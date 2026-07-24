@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cra-controls"
+version = "0.0.0"
+description = "Annexes I and II of the Cyber Resilience Act as a versioned, machine-readable control catalogue"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "cra-controls contributors" }]
+keywords = ["cra", "cyber-resilience-act", "compliance", "oscal", "sbom", "cwe"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Legal Industry",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Typing :: Typed",
+]
+dependencies = [
+  "pydantic>=2.7",
+  "pyyaml>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/OWNER/cra-controls"
+Source = "https://github.com/OWNER/cra-controls"
+Changelog = "https://github.com/OWNER/cra-controls/blob/main/CHANGELOG.md"
+Issues = "https://github.com/OWNER/cra-controls/issues"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.5",
+]
+
+[project.scripts]
+cra-controls = "cra_controls.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cra_controls"]
+
+# Ship the catalogue and the CWE mappings inside the wheel so the CLI works without a checkout.
+[tool.hatch.build.targets.wheel.force-include]
+"catalogue" = "cra_controls/catalogue"
+"mappings/cwe.yaml" = "cra_controls/mappings/cwe.yaml"
+"mappings/cwe-reference.json" = "cra_controls/mappings/cwe-reference.json"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
