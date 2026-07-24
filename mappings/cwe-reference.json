@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "retrieved": "2026-04-30",
+    "source": "MITRE CWE List",
+    "url": "https://cwe.mitre.org/data/csv/1000.csv.zip",
+    "version": "4.20",
+    "view": "1000"
+  },
+  "names": {
+    "CWE-1104": "Use of Unmaintained Third Party Components",
+    "CWE-1188": "Initialization of a Resource with an Insecure Default",
+    "CWE-1266": "Improper Scrubbing of Sensitive Data from Decommissioned Device",
+    "CWE-1277": "Firmware Not Updateable",
+    "CWE-1329": "Reliance on Component That is Not Updateable",
+    "CWE-1392": "Use of Default Credentials",
+    "CWE-1395": "Dependency on Vulnerable Third-Party Component",
+    "CWE-212": "Improper Removal of Sensitive Information Before Storage or Transfer",
+    "CWE-223": "Omission of Security-relevant Information",
+    "CWE-276": "Incorrect Default Permissions",
+    "CWE-284": "Improper Access Control",
+    "CWE-287": "Improper Authentication",
+    "CWE-311": "Missing Encryption of Sensitive Data",
+    "CWE-312": "Cleartext Storage of Sensitive Information",
+    "CWE-319": "Cleartext Transmission of Sensitive Information",
+    "CWE-345": "Insufficient Verification of Data Authenticity",
+    "CWE-353": "Missing Support for Integrity Check",
+    "CWE-400": "Uncontrolled Resource Consumption",
+    "CWE-405": "Asymmetric Resource Consumption (Amplification)",
+    "CWE-406": "Insufficient Control of Network Message Volume (Network Amplification)",
+    "CWE-459": "Incomplete Cleanup",
+    "CWE-657": "Violation of Secure Design Principles",
+    "CWE-693": "Protection Mechanism Failure",
+    "CWE-770": "Allocation of Resources Without Limits or Throttling",
+    "CWE-778": "Insufficient Logging",
+    "CWE-862": "Missing Authorization"
+  }
+}

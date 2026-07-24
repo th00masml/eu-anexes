@@ -1,0 +1,191 @@
+cwe_reference:
+  view: '1000'
+  version: '4.20'
+  retrieved: '2026-04-30'
+scope:
+  annexes:
+  - I
+  excluded:
+    annexes:
+    - II
+    reason: Annex II is information and instructions to the user, not product properties or vulnerability
+      handling; CWE does not classify it.
+mappings:
+- requirement_id: CRA-A1-P1-01
+  cwe: CWE-657
+  cwe_name: Violation of Secure Design Principles
+  confidence: low
+  rationale: A general 'appropriate level of cybersecurity' obligation maps only to the broad principle
+    of secure design, not to any specific weakness.
+- requirement_id: CRA-A1-P1-02a
+  cwe: CWE-1395
+  cwe_name: Dependency on Vulnerable Third-Party Component
+  confidence: medium
+  rationale: Shipping without known exploitable vulnerabilities is defeated most often by a vulnerable
+    third-party dependency.
+- requirement_id: CRA-A1-P1-02a
+  cwe: CWE-1104
+  cwe_name: Use of Unmaintained Third Party Components
+  confidence: low
+  rationale: Unmaintained components are a common source of the known vulnerabilities this point forbids.
+- requirement_id: CRA-A1-P1-02b
+  cwe: CWE-1188
+  cwe_name: Initialization of a Resource with an Insecure Default
+  confidence: high
+  rationale: A resource initialised with an insecure default is the direct negation of a secure by default
+    configuration.
+- requirement_id: CRA-A1-P1-02b
+  cwe: CWE-1392
+  cwe_name: Use of Default Credentials
+  confidence: medium
+  rationale: Default credentials are the most common specific instance of an insecure default.
+- requirement_id: CRA-A1-P1-02b
+  cwe: CWE-276
+  cwe_name: Incorrect Default Permissions
+  confidence: medium
+  rationale: Incorrect default permissions are an insecure default in the access-control dimension.
+- requirement_id: CRA-A1-P1-02c
+  cwe: CWE-1329
+  cwe_name: Reliance on Component That is Not Updateable
+  confidence: high
+  rationale: Reliance on a component that cannot be updated makes addressing vulnerabilities through updates
+    impossible.
+- requirement_id: CRA-A1-P1-02c
+  cwe: CWE-1277
+  cwe_name: Firmware Not Updateable
+  confidence: medium
+  rationale: Non-updateable firmware is the hardware-level form of the same defect.
+- requirement_id: CRA-A1-P1-02d
+  cwe: CWE-284
+  cwe_name: Improper Access Control
+  confidence: high
+  rationale: Improper access control is the umbrella weakness for the access protection this point requires.
+- requirement_id: CRA-A1-P1-02d
+  cwe: CWE-287
+  cwe_name: Improper Authentication
+  confidence: medium
+  rationale: Improper authentication is the authentication-side failure of access protection.
+- requirement_id: CRA-A1-P1-02d
+  cwe: CWE-862
+  cwe_name: Missing Authorization
+  confidence: medium
+  rationale: Missing authorization is the authorization-side failure of access protection.
+- requirement_id: CRA-A1-P1-02e
+  cwe: CWE-311
+  cwe_name: Missing Encryption of Sensitive Data
+  confidence: high
+  rationale: Missing encryption of sensitive data is the direct negation of the confidentiality protection
+    required here.
+- requirement_id: CRA-A1-P1-02e
+  cwe: CWE-319
+  cwe_name: Cleartext Transmission of Sensitive Information
+  confidence: medium
+  rationale: Cleartext transmission is the in-transit form of the confidentiality failure.
+- requirement_id: CRA-A1-P1-02e
+  cwe: CWE-312
+  cwe_name: Cleartext Storage of Sensitive Information
+  confidence: medium
+  rationale: Cleartext storage is the at-rest form of the confidentiality failure.
+- requirement_id: CRA-A1-P1-02f
+  cwe: CWE-345
+  cwe_name: Insufficient Verification of Data Authenticity
+  confidence: high
+  rationale: Insufficient verification of data authenticity is the core integrity failure this point guards
+    against.
+- requirement_id: CRA-A1-P1-02f
+  cwe: CWE-353
+  cwe_name: Missing Support for Integrity Check
+  confidence: medium
+  rationale: Missing support for an integrity check is the mechanism-level form of the same gap.
+- requirement_id: CRA-A1-P1-02h
+  cwe: CWE-400
+  cwe_name: Uncontrolled Resource Consumption
+  confidence: medium
+  rationale: Uncontrolled resource consumption is the weakness behind the denial-of-service impact this
+    point requires resilience against.
+- requirement_id: CRA-A1-P1-02h
+  cwe: CWE-770
+  cwe_name: Allocation of Resources Without Limits or Throttling
+  confidence: medium
+  rationale: Allocation of resources without limits is a specific route to that resource exhaustion.
+- requirement_id: CRA-A1-P1-02i
+  cwe: CWE-406
+  cwe_name: Insufficient Control of Network Message Volume (Network Amplification)
+  confidence: medium
+  rationale: Insufficient control of network message volume is the amplification weakness by which a product
+    harms other devices' availability.
+- requirement_id: CRA-A1-P1-02i
+  cwe: CWE-405
+  cwe_name: Asymmetric Resource Consumption (Amplification)
+  confidence: low
+  rationale: Asymmetric resource consumption is a related amplification pattern.
+- requirement_id: CRA-A1-P1-02k
+  cwe: CWE-693
+  cwe_name: Protection Mechanism Failure
+  confidence: medium
+  rationale: Exploitation mitigation techniques are protection mechanisms; their absence is a protection
+    mechanism failure.
+- requirement_id: CRA-A1-P1-02l
+  cwe: CWE-778
+  cwe_name: Insufficient Logging
+  confidence: high
+  rationale: Insufficient logging is the direct negation of recording relevant internal activity.
+- requirement_id: CRA-A1-P1-02l
+  cwe: CWE-223
+  cwe_name: Omission of Security-relevant Information
+  confidence: medium
+  rationale: Omission of security-relevant information is the same gap seen from the monitoring side.
+- requirement_id: CRA-A1-P1-02m
+  cwe: CWE-1266
+  cwe_name: Improper Scrubbing of Sensitive Data from Decommissioned Device
+  confidence: high
+  rationale: Improper scrubbing of sensitive data from a decommissioned device is the direct negation
+    of secure permanent data removal.
+- requirement_id: CRA-A1-P1-02m
+  cwe: CWE-459
+  cwe_name: Incomplete Cleanup
+  confidence: medium
+  rationale: Incomplete cleanup is the general-purpose form of the same failure.
+- requirement_id: CRA-A1-P1-02m
+  cwe: CWE-212
+  cwe_name: Improper Removal of Sensitive Information Before Storage or Transfer
+  confidence: medium
+  rationale: Improper removal of sensitive information before transfer covers the data-migration clause
+    of this point.
+- requirement_id: CRA-A1-P2-01
+  cwe: CWE-1104
+  cwe_name: Use of Unmaintained Third Party Components
+  confidence: low
+  rationale: An SBOM's purpose is to surface unmaintained third-party components; the mapping is to what
+    the requirement detects, not to a weakness in the requirement itself.
+- requirement_id: CRA-A1-P2-01
+  cwe: CWE-1395
+  cwe_name: Dependency on Vulnerable Third-Party Component
+  confidence: low
+  rationale: Likewise it surfaces dependencies on vulnerable third-party components.
+unmapped:
+- requirement_id: CRA-A1-P1-02
+  reason: Chapeau conditioning the sub-points on the risk assessment; not itself a product property that
+    a weakness could negate.
+- requirement_id: CRA-A1-P1-02g
+  reason: Data minimisation is a privacy/purpose obligation; CWE classifies security weaknesses, not data-protection
+    principles.
+- requirement_id: CRA-A1-P1-02j
+  reason: Attack-surface limitation is a design principle spanning many weaknesses rather than corresponding
+    to a specific one.
+- requirement_id: CRA-A1-P2-02
+  reason: Remediating vulnerabilities without delay is a process obligation; CWE classifies product weaknesses,
+    not processes.
+- requirement_id: CRA-A1-P2-03
+  reason: Regular security testing is a process obligation, not a weakness.
+- requirement_id: CRA-A1-P2-04
+  reason: Disclosing information about fixed vulnerabilities is a process obligation, not a weakness.
+- requirement_id: CRA-A1-P2-05
+  reason: A coordinated vulnerability disclosure policy is a process obligation, not a weakness.
+- requirement_id: CRA-A1-P2-06
+  reason: Facilitating vulnerability reporting is a process obligation, not a weakness.
+- requirement_id: CRA-A1-P2-07
+  reason: Secure update distribution is a process/mechanism obligation; the product-property side of updates
+    is covered by CRA-A1-P1-02c.
+- requirement_id: CRA-A1-P2-08
+  reason: Disseminating security updates without delay is a process obligation, not a weakness.
