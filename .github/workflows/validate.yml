@@ -1,0 +1,41 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -e ".[dev]"
+
+      # The JSON Schema is generated from the models. A hand-edited or stale file fails here.
+      - name: JSON Schema is current
+        run: python -m cra_controls.schema_gen --check
+
+      # Likewise the exports: they are build artefacts, not hand-maintained files.
+      - name: Exports are current
+        run: cra-controls export --format=all --check
+
+      # CWE names must match the pinned MITRE reference, and coverage must be exhaustive.
+      - name: CWE mappings are sound
+        run: cra-controls mappings
+
+      - name: Lint
+        run: ruff check .
+
+      # Includes the citation gate: no record ships without a traceable quotation.
+      - name: Tests
+        run: pytest
+
+      - name: Validate catalogue
+        run: cra-controls validate catalogue/annex-i.yaml catalogue/annex-ii.yaml

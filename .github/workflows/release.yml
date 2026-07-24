@@ -1,0 +1,129 @@
+name: release
+
+# Triggered by a version tag, e.g. v0.1.0. The tag drives the version stamped into the Python
+# and npm packages, so pyproject.toml / package.json can stay at 0.0.0 between releases.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write        # create the GitHub release
+  id-token: write        # PyPI trusted publishing (OIDC), no stored token
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: version
+        run: echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Stamp the version from the tag
+        run: |
+          v="${{ steps.version.outputs.version }}"
+          sed -i "s/^version = \"0.0.0\"/version = \"$v\"/" pyproject.toml
+          sed -i "s/\"version\": \"0.0.0\"/\"version\": \"$v\"/" npm/package.json
+          sed -i "s/__version__ = \"0.0.0\"/__version__ = \"$v\"/" src/cra_controls/__init__.py
+
+      - name: Install
+        run: pip install -e ".[dev]" build
+
+      # The exports embed the version, so regenerate and let the tests confirm nothing else moved.
+      - name: Regenerate exports and run the gate
+        run: |
+          cra-controls export --format=all --write
+          cra-controls export --format=all --check
+          ruff check .
+          pytest -q
+
+      - name: Build Python sdist and wheel
+        run: python -m build -o dist_release .
+
+      - name: Build npm tarball
+        working-directory: npm
+        run: |
+          node build-npm.mjs
+          npm pack --pack-destination ../dist_release
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: |
+            dist_release/*
+            dist/oscal-catalog.json
+            dist/catalogue.json
+
+      - name: GitHub release with artefacts
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist_release/*.whl
+            dist_release/*.tar.gz
+            dist_release/*.tgz
+            dist/oscal-catalog.json
+            dist/catalogue.json
+          body: |
+            Automated release. Not legal advice and not a conformity assessment; see DISCLAIMER.md.
+
+            Artefacts:
+            - Python wheel and sdist (`pip install cra-controls`)
+            - npm tarball (`@cra/controls`)
+            - `oscal-catalog.json` — OSCAL catalog export
+            - `catalogue.json` — full catalogue bundle (requirements + CWE mappings)
+
+  publish-pypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist_release
+      - name: Keep only Python distributions
+        run: |
+          mkdir -p pydist
+          cp dist_release/*.whl dist_release/*.tar.gz pydist/ 2>/dev/null || true
+      # Trusted publishing: configure the project on PyPI, no token needed.
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: pydist
+
+  publish-npm:
+    needs: build
+    runs-on: ubuntu-latest
+    # Runs only if an npm token is configured; skipped otherwise so the release still succeeds.
+    if: ${{ github.repository_owner != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          registry-url: "https://registry.npmjs.org"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist_release
+      - name: Publish to npm if a token is present
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "NPM_TOKEN not set; skipping npm publish."
+            exit 0
+          fi
+          tgz=$(ls dist_release/*.tgz)
+          npm publish "$tgz" --access public
