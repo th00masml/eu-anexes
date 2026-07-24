@@ -1,0 +1,15 @@
+# Deliberately broken fixture: the record has no `citation` block at all.
+# A record without a citation is not a catalogue entry. This must fail validation.
+schema_version: 1
+annex: I
+requirements:
+  - id: CRA-A1-P2-01
+    annex: I
+    part: II
+    point: "1"
+    subpoint: null
+    type: vulnerability-handling
+    verifiability: automatable
+    status: draft
+    interpretation:
+      split_rationale: "One record per point."

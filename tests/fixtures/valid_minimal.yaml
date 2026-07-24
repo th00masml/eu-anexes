@@ -1,0 +1,24 @@
+# Test fixture. The citation text below is SYNTHETIC and is not the text of the Regulation.
+# Fixtures must never contain real quoted text, so that a fixture can never be mistaken for
+# catalogue content or scraped as if it were authoritative.
+schema_version: 1
+annex: I
+requirements:
+  - id: CRA-A1-P2-01
+    annex: I
+    part: II
+    point: "1"
+    subpoint: null
+    type: vulnerability-handling
+    verifiability: automatable
+    status: draft
+    citation:
+      en: "SYNTHETIC TEST FIXTURE - placeholder standing in for a quoted requirement."
+      source_url: "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+      retrieved: "2026-07-24"
+    translation:
+      pl: null
+    interpretation:
+      split_rationale: "One record per point, since this part has no lettered sub-points."
+      open_questions:
+        - "Point numbering not yet confirmed against the Official Journal. [VERIFY: EUR-Lex]"

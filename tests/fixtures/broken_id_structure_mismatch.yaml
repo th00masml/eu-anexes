@@ -1,0 +1,19 @@
+# Deliberately broken fixture: the identifier says Part I point 3, the structural fields say
+# Part II point 1. This is the most likely hand-entry error and must fail validation.
+schema_version: 1
+annex: I
+requirements:
+  - id: CRA-A1-P1-03
+    annex: I
+    part: II
+    point: "1"
+    subpoint: null
+    type: vulnerability-handling
+    verifiability: automatable
+    status: draft
+    citation:
+      en: "SYNTHETIC TEST FIXTURE - placeholder standing in for a quoted requirement."
+      source_url: "https://eur-lex.europa.eu/eli/reg/2024/2847/oj"
+      retrieved: "2026-07-24"
+    interpretation:
+      split_rationale: "One record per point."

@@ -1,0 +1,18 @@
+# Deliberately broken fixture: quoted text with no source to check it against.
+# A quotation nobody can trace is worse than no quotation. This must fail validation.
+schema_version: 1
+annex: I
+requirements:
+  - id: CRA-A1-P2-01
+    annex: I
+    part: II
+    point: "1"
+    subpoint: null
+    type: vulnerability-handling
+    verifiability: automatable
+    status: draft
+    citation:
+      en: "SYNTHETIC TEST FIXTURE - placeholder standing in for a quoted requirement."
+      retrieved: "2026-07-24"
+    interpretation:
+      split_rationale: "One record per point."
