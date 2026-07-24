@@ -1,0 +1,352 @@
+# Annex II to Regulation (EU) 2024/2847 -- INFORMATION AND INSTRUCTIONS TO THE USER
+#
+# Complete: 9 numbered points, where point 8 is a CHAPEAU governing sub-points (a) to (f).
+# Annex II is not divided into parts, so identifiers omit the -P segment: CRA-A2-01 ... CRA-A2-09,
+# plus CRA-A2-08a ... CRA-A2-08f.
+#
+# Provenance
+# ----------
+# Read from the EUR-Lex HTML rendering of the Official Journal, where each point label sits in
+# its own table cell, so the structure is explicit and no marker heuristics are involved.
+#
+# Verified against the Official Journal PDF -- the authentic act -- by containment: every
+# citation below occurs verbatim in the PDF text once whitespace is removed on both sides.
+# Both language versions were checked this way.
+#
+# ELI http://data.europa.eu/eli/reg/2024/2847/oj, OJ L of 20.11.2024.
+#
+# The only transformation applied to quoted text is whitespace normalisation: NBSP folded to a
+# normal space, runs of whitespace collapsed to one. No other character was changed. Note that
+# the printed labels differ by language version -- Annex I EN prints (1) and (a), Annex I PL
+# prints 1) and a), Annex II EN prints 1. -- which is why identifiers normalise rather than
+# quote them. See mappings/README.md and catalogue/SOURCES.md.
+
+schema_version: 1
+annex: II
+requirements:
+- id: CRA-A2-01
+  annex: II
+  part: null
+  point: '1'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: the name, registered trade name or registered trademark of the manufacturer, and the postal address,
+      the email address or other digital contact as well as, where available, the website at which the
+      manufacturer can be contacted;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: imię i nazwisko lub nazwa, zarejestrowana nazwa handlowa lub zarejestrowany znak towarowy producenta
+      oraz adres pocztowy, adres e-mail lub inna cyfrowa forma kontaktu, a jeżeli jest dostępna – również
+      strona internetowa, za pomocą której można skontaktować się z producentem;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-02
+  annex: II
+  part: null
+  point: '2'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: the single point of contact where information about vulnerabilities of the product with digital
+      elements can be reported and received, and where the manufacturer’s policy on coordinated vulnerability
+      disclosure can be found;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: pojedynczy punkt kontaktowy, w którym można zgłosić i otrzymać informacje o podatnościach produktu
+      z elementami cyfrowymi oraz o tym, gdzie można się zapoznać z polityką producenta w zakresie skoordynowanego
+      ujawniania podatności;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-03
+  annex: II
+  part: null
+  point: '3'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: name and type and any additional information enabling the unique identification of the product
+      with digital elements;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: nazwa i rodzaj oraz wszelkie dodatkowe informacje umożliwiające jednoznaczną identyfikację produktu
+      z elementami cyfrowymi;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-04
+  annex: II
+  part: null
+  point: '4'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: the intended purpose of the product with digital elements, including the security environment
+      provided by the manufacturer, as well as the product’s essential functionalities and information
+      about the security properties;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: przeznaczenie produktu z elementami cyfrowymi, w tym środowisko bezpieczeństwa zapewnione przez
+      producenta, a także zasadnicze funkcje produktu i informacje o zabezpieczeniach;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-05
+  annex: II
+  part: null
+  point: '5'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: any known or foreseeable circumstance, related to the use of the product with digital elements
+      in accordance with its intended purpose or under conditions of reasonably foreseeable misuse, which
+      may lead to significant cybersecurity risks;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: wszelkie znane lub dające się przewidzieć okoliczności wykorzystania produktu z elementami cyfrowymi
+      zgodnie z przeznaczeniem lub w warunkach racjonalnie przewidywalnego niewłaściwego wykorzystania,
+      które mogą powodować istotne ryzyko w cyberprzestrzeni;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-06
+  annex: II
+  part: null
+  point: '6'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: where applicable, the internet address at which the EU declaration of conformity can be accessed;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: w stosownych przypadkach adres strony internetowej, na której jest dostępna deklaracja zgodności
+      UE;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-07
+  annex: II
+  part: null
+  point: '7'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: the type of technical security support offered by the manufacturer and the end-date of the support
+      period during which users can expect vulnerabilities to be handled and to receive security updates;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: rodzaj wsparcia technicznego w zakresie bezpieczeństwa oferowanego przez producenta oraz data
+      zakończenia okresu wsparcia, przez który użytkownicy mogą spodziewać się, że podatności zostaną
+      usunięte i otrzymywania aktualizacji zabezpieczeń;
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions:
+    - 'The end-date of the support period interacts with the minimum support period in Article 13. [VERIFY:
+      Article 13 paragraph number on EUR-Lex]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08
+  annex: II
+  part: null
+  point: '8'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: 'detailed instructions or an internet address referring to such detailed instructions and information
+      on:'
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: 'szczegółowe instrukcje lub adres strony internetowej z takimi szczegółowymi instrukcjami oraz
+      informacjami na temat:'
+  interpretation:
+    split_rationale: The chapeau of point 8, kept as its own record because it governs sub-points (a)
+      to (f) and carries the 'or an internet address referring to such detailed instructions' alternative.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08a
+  annex: II
+  part: null
+  point: '8'
+  subpoint: a
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: the necessary measures during initial commissioning and throughout the lifetime of the product
+      with digital elements to ensure its secure use;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: środków niezbędnych do zapewnienia bezpiecznego użytkowania produktu z elementami cyfrowymi przy
+      pierwszym uruchomieniu oraz przez cały okres użytkowania;
+  interpretation:
+    split_rationale: One record per lettered sub-point, read together with the chapeau in CRA-A2-08.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08b
+  annex: II
+  part: null
+  point: '8'
+  subpoint: b
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: how changes to the product with digital elements can affect the security of data;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: możliwego wpływu zmian w produkcie z elementami cyfrowymi na bezpieczeństwo danych;
+  interpretation:
+    split_rationale: One record per lettered sub-point, read together with the chapeau in CRA-A2-08.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08c
+  annex: II
+  part: null
+  point: '8'
+  subpoint: c
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: how security-relevant updates can be installed;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: sposobu instalowania aktualizacji istotnych dla bezpieczeństwa;
+  interpretation:
+    split_rationale: One record per lettered sub-point, read together with the chapeau in CRA-A2-08.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08d
+  annex: II
+  part: null
+  point: '8'
+  subpoint: d
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: the secure decommissioning of the product with digital elements, including information on how
+      user data can be securely removed;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: bezpiecznego wycofania produktu z elementami cyfrowymi z użytku, w tym informacji o tym, jak bezpiecznie
+      usunąć dane użytkownika;
+  interpretation:
+    split_rationale: One record per lettered sub-point, read together with the chapeau in CRA-A2-08.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08e
+  annex: II
+  part: null
+  point: '8'
+  subpoint: e
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: how the default setting enabling the automatic installation of security updates, as required by
+      Part I, point (2)(c), of Annex I, can be turned off;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: wyłączenia ustawień domyślnych umożliwiających automatyczną instalację aktualizacji zabezpieczeń,
+      zgodnie z wymaganiami załącznika I część I pkt 2 lit. c);
+  interpretation:
+    split_rationale: One record per lettered sub-point, read together with the chapeau in CRA-A2-08.
+    open_questions:
+    - Cross-references Annex I Part I point (2)(c) -- CRA-A1-P1-02c in this catalogue.
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-08f
+  annex: II
+  part: null
+  point: '8'
+  subpoint: f
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: where the product with digital elements is intended for integration into other products with digital
+      elements, the information necessary for the integrator to comply with the essential cybersecurity
+      requirements set out in Annex I and the documentation requirements set out in Annex VII.
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: jeżeli produkt z elementami cyfrowymi ma być integrowany z innymi produktami z elementami cyfrowymi
+      – informacje niezbędne osobie integrującej do spełnienia zasadniczych wymagań w zakresie cyberbezpieczeństwa
+      określonych w załączniku I oraz wymagań dotyczących dokumentacji określonych w załączniku VII;
+  interpretation:
+    split_rationale: One record per lettered sub-point, read together with the chapeau in CRA-A2-08.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A2-09
+  annex: II
+  part: null
+  point: '9'
+  subpoint: null
+  type: user-information
+  verifiability: documentary
+  status: verified
+  citation:
+    en: If the manufacturer decides to make available the software bill of materials to the user, information
+      on where the software bill of materials can be accessed.
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: jeżeli producent zdecyduje, że udostępni użytkownikowi zestawienie podstawowych materiałów do
+      produkcji oprogramowania, informacje o tym, gdzie można uzyskać dostęp do tego zestawienia.
+  interpretation:
+    split_rationale: One record per numbered point.
+    open_questions:
+    - Making the SBOM available to the user is optional here, which does not relieve the manufacturer
+      of drawing one up under Annex I Part II point (1).
+  supersedes: null
+  superseded_by: null

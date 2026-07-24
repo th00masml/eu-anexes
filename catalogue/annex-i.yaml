@@ -1,0 +1,591 @@
+# Annex I to Regulation (EU) 2024/2847 -- ESSENTIAL CYBERSECURITY REQUIREMENTS
+#
+# Complete: Part I (15 records) and Part II (8 records).
+#
+# Part I point (2) is a CHAPEAU. It is kept as its own record, CRA-A1-P1-02, because it
+# conditions all thirteen sub-points on the Article 13(2) risk assessment and on "where
+# applicable". Sub-points CRA-A1-P1-02a ... -02m must be read together with it.
+#
+# Provenance
+# ----------
+# Read from the EUR-Lex HTML rendering of the Official Journal, where each point label sits in
+# its own table cell, so the structure is explicit and no marker heuristics are involved.
+#
+# Verified against the Official Journal PDF -- the authentic act -- by containment: every
+# citation below occurs verbatim in the PDF text once whitespace is removed on both sides.
+# Both language versions were checked this way.
+#
+# ELI http://data.europa.eu/eli/reg/2024/2847/oj, OJ L of 20.11.2024.
+#
+# The only transformation applied to quoted text is whitespace normalisation: NBSP folded to a
+# normal space, runs of whitespace collapsed to one. No other character was changed. Note that
+# the printed labels differ by language version -- Annex I EN prints (1) and (a), Annex I PL
+# prints 1) and a), Annex II EN prints 1. -- which is why identifiers normalise rather than
+# quote them. See mappings/README.md and catalogue/SOURCES.md.
+
+schema_version: 1
+annex: I
+requirements:
+- id: CRA-A1-P1-01
+  annex: I
+  part: I
+  point: '1'
+  subpoint: null
+  type: product-property
+  verifiability: documentary
+  status: verified
+  citation:
+    en: Products with digital elements shall be designed, developed and produced in such a way that they
+      ensure an appropriate level of cybersecurity based on the risks.
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: Produkty z elementami cyfrowymi należy projektować, opracowywać i produkować tak, by zapewniały
+      odpowiedni poziom cyberbezpieczeństwa stosownie do ryzyka;
+  interpretation:
+    split_rationale: One record per numbered point; point (1) is a free-standing general obligation.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02
+  annex: I
+  part: I
+  point: '2'
+  subpoint: null
+  type: product-property
+  verifiability: documentary
+  status: verified
+  citation:
+    en: 'On the basis of the cybersecurity risk assessment referred to in Article 13(2) and where applicable,
+      products with digital elements shall:'
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: 'Na podstawie oceny ryzyka w cyberprzestrzeni, o której mowa w art. 13 ust. 2, i w stosownych
+      przypadkach produkty z elementami cyfrowymi:'
+  interpretation:
+    split_rationale: The chapeau of point (2), kept as its own record because it conditions all thirteen
+      sub-points on the Article 13(2) risk assessment and on 'where applicable'. Folding it into each
+      sub-point would make those citations non-verbatim; dropping it would lose a material qualifier.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02a
+  annex: I
+  part: I
+  point: '2'
+  subpoint: a
+  type: product-property
+  verifiability: manual
+  status: verified
+  citation:
+    en: be made available on the market without known exploitable vulnerabilities;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: są udostępniane bez żadnych znanych i możliwych do wykorzystania podatności;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - '''Known exploitable'' is relative to public knowledge at a moment in time; the Act names no reference
+      source and no cut-off. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02b
+  annex: I
+  part: I
+  point: '2'
+  subpoint: b
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: be made available on the market with a secure by default configuration, unless otherwise agreed
+      between manufacturer and business user in relation to a tailor-made product with digital elements,
+      including the possibility to reset the product to its original state;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: są udostępniane na rynku w bezpiecznej konfiguracji domyślnej, obejmującej możliwość zresetowania
+      produktu do stanu pierwotnego, chyba że producent i użytkownik biznesowy uzgodnią inaczej w odniesieniu
+      do produktu z elementami cyfrowymi dostosowanego do indywidualnych potrzeb;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - '''Secure by default configuration'' has no technical threshold in the Act. cra-reference-device
+      encodes one reading of it as an executable test. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02c
+  annex: I
+  part: I
+  point: '2'
+  subpoint: c
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: ensure that vulnerabilities can be addressed through security updates, including, where applicable,
+      through automatic security updates that are installed within an appropriate timeframe enabled as
+      a default setting, with a clear and easy-to-use opt-out mechanism, through the notification of available
+      updates to users, and the option to temporarily postpone them;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniają możliwość eliminowania podatności przez aktualizacje zabezpieczeń, w tym w stosownych
+      przypadkach automatyczne aktualizacje zabezpieczeń instalowane w odpowiednim czasie dzięki ustawieniom
+      domyślnym, z jasnym i łatwym do zastosowania mechanizmem opt-out oraz z powiadamianiem użytkowników
+      o dostępnych aktualizacjach oraz możliwości ich tymczasowego odroczenia;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - '''Appropriate timeframe'' for automatic security updates is not quantified. [VERIFY against harmonised
+      standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02d
+  annex: I
+  part: I
+  point: '2'
+  subpoint: d
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: ensure protection from unauthorised access by appropriate control mechanisms, including but not
+      limited to authentication, identity or access management systems, and report on possible unauthorised
+      access;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniają ochronę przed nieuprawnionym dostępem dzięki odpowiednim mechanizmom kontroli, w tym
+      między innymi systemom uwierzytelniania, identyfikacji lub zarządzania dostępem, a także raportowania
+      o potencjalnym nieuprawnionym dostępie;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02e
+  annex: I
+  part: I
+  point: '2'
+  subpoint: e
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: protect the confidentiality of stored, transmitted or otherwise processed data, personal or other,
+      such as by encrypting relevant data at rest or in transit by state of the art mechanisms, and by
+      using other technical means;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniają ochronę poufności przechowywanych, przekazywanych lub w inny sposób przetwarzanych
+      danych, w tym danych osobowych lub innych, w tym przez szyfrowanie odpowiednich danych odłożonych
+      lub danych przesyłanych z wykorzystaniem najnowocześniejszych mechanizmów oraz przez zastosowanie
+      innych środków technicznych;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - '''State of the art mechanisms'' is not enumerated. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02f
+  annex: I
+  part: I
+  point: '2'
+  subpoint: f
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: protect the integrity of stored, transmitted or otherwise processed data, personal or other, commands,
+      programs and configuration against any manipulation or modification not authorised by the user,
+      and report on corruptions;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniają ochronę integralności przechowywanych, przekazywanych lub w inny sposób przetwarzanych
+      danych, w tym danych osobowych lub innych, komend, programów i konfiguracji przed wszelką manipulacją
+      lub modyfikacją nieautoryzowaną przez użytkownika, a także powiadamiają o uszkodzeniach danych;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02g
+  annex: I
+  part: I
+  point: '2'
+  subpoint: g
+  type: product-property
+  verifiability: manual
+  status: verified
+  citation:
+    en: process only data, personal or other, that are adequate, relevant and limited to what is necessary
+      in relation to the intended purpose of the product with digital elements (data minimisation);
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: przetwarzają tylko te dane, w tym dane osobowe lub inne, które są adekwatne, stosowne oraz ograniczone
+      do tego, co niezbędne w związku z przeznaczeniem produktu z elementami cyfrowymi (minimalizacja
+      danych);
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02h
+  annex: I
+  part: I
+  point: '2'
+  subpoint: h
+  type: product-property
+  verifiability: manual
+  status: verified
+  citation:
+    en: protect the availability of essential and basic functions, also after an incident, including through
+      resilience and mitigation measures against denial-of-service attacks;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniają ochronę dostępności najważniejszych i podstawowych funkcji, również po incydencie,
+      w tym dzięki odporności na ataki typu „odmowa usługi” i środkom łagodzącym ich skutki;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - '''Essential and basic functions'' is not defined; the scoping is left to the manufacturer. [VERIFY
+      against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02i
+  annex: I
+  part: I
+  point: '2'
+  subpoint: i
+  type: product-property
+  verifiability: manual
+  status: verified
+  citation:
+    en: minimise the negative impact by the products themselves or connected devices on the availability
+      of services provided by other devices or networks;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: minimalizują negatywny wpływ samych produktów lub urządzeń podłączonych do internetu na dostępność
+      usług dostarczanych przez inne urządzenia lub sieci;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02j
+  annex: I
+  part: I
+  point: '2'
+  subpoint: j
+  type: product-property
+  verifiability: manual
+  status: verified
+  citation:
+    en: be designed, developed and produced to limit attack surfaces, including external interfaces;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: są projektowane, opracowywane i produkowane tak, by ograniczyć powierzchnię ataku, w tym interfejsów
+      zewnętrznych;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - '''Limit attack surfaces'' sets no measurable target. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02k
+  annex: I
+  part: I
+  point: '2'
+  subpoint: k
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: be designed, developed and produced to reduce the impact of an incident using appropriate exploitation
+      mitigation mechanisms and techniques;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: są projektowane, opracowywane i produkowane tak, by zmniejszyć wpływ incydentu przy użyciu odpowiednich
+      mechanizmów i technik łagodzenia skutków wykorzystania;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02l
+  annex: I
+  part: I
+  point: '2'
+  subpoint: l
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: provide security related information by recording and monitoring relevant internal activity, including
+      the access to or modification of data, services or functions, with an opt-out mechanism for the
+      user;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: dostarczają informacje związane z bezpieczeństwem dzięki rejestrowaniu i monitorowaniu odpowiedniej
+      aktywności wewnętrznej, w tym dostępu do danych, usług lub funkcji lub ich modyfikacji, z mechanizmem
+      opt-out dla użytkownika;
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions:
+    - The required user opt-out can conflict with retaining security evidence; the Act does not resolve
+      the tension. [VERIFY against harmonised standard]
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P1-02m
+  annex: I
+  part: I
+  point: '2'
+  subpoint: m
+  type: product-property
+  verifiability: automatable
+  status: verified
+  citation:
+    en: provide the possibility for users to securely and easily remove on a permanent basis all data
+      and settings and, where such data can be transferred to other products or systems, ensure that this
+      is done in a secure manner.
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: dają użytkownikom możliwość bezpiecznego i łatwego usuwania na stałe wszystkich danych i ustawień,
+      a jeżeli takie dane mogą być przekazywane do innych produktów lub systemów, zapewniają, że odbywa
+      się to bezpiecznie.
+  interpretation:
+    split_rationale: One record per lettered sub-point. The obligation is conditioned by the chapeau in
+      CRA-A1-P1-02 and must be read together with it.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-01
+  annex: I
+  part: II
+  point: '1'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: automatable
+  status: verified
+  citation:
+    en: identify and document vulnerabilities and components contained in products with digital elements,
+      including by drawing up a software bill of materials in a commonly used and machine-readable format
+      covering at the very least the top-level dependencies of the products;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: identyfikowania i dokumentowania podatności i komponentów zawartych w produkcie z elementami cyfrowymi,
+      w tym przez sporządzenie zestawienia podstawowych materiałów do produkcji oprogramowania w powszechnie
+      używanym formacie nadającym się do odczytu maszynowego, obejmującego co najmniej zależności najwyższego
+      poziomu produktów;
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions:
+    - The Act gives no technical definition of 'top-level dependencies'. cra-sbom-gate reads it as the
+      set reachable by depends-on from the graph root. [VERIFY against harmonised standard]
+    - '''Commonly used and machine-readable format'' is not enumerated; CycloneDX and SPDX are an assumption.
+      [VERIFY against harmonised standard]'
+    - The wording is 'at the very least' the top-level dependencies, so this scope is a floor rather than
+      a target.
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-02
+  annex: I
+  part: II
+  point: '2'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: manual
+  status: verified
+  citation:
+    en: in relation to the risks posed to products with digital elements, address and remediate vulnerabilities
+      without delay, including by providing security updates; where technically feasible, new security
+      updates shall be provided separately from functionality updates;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: w odniesieniu do ryzyka, jakie stwarzają produkty z elementami cyfrowymi – bezzwłocznego reagowania
+      na podatności i ich eliminowania, w tym przez udostępnianie aktualizacji zabezpieczeń; jeżeli jest
+      to technicznie wykonalne, nowe aktualizacje zabezpieczeń dostarcza się oddzielnie od aktualizacji
+      funkcji;
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions:
+    - '''Without delay'' has no stated threshold. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-03
+  annex: I
+  part: II
+  point: '3'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: documentary
+  status: verified
+  citation:
+    en: apply effective and regular tests and reviews of the security of the product with digital elements;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: przeprowadzania skutecznych i regularnych testów i przeglądów bezpieczeństwa produktu z elementami
+      cyfrowymi;
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions:
+    - '''Effective and regular'' sets neither a method nor a cadence. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-04
+  annex: I
+  part: II
+  point: '4'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: manual
+  status: verified
+  citation:
+    en: once a security update has been made available, share and publicly disclose information about
+      fixed vulnerabilities, including a description of the vulnerabilities, information allowing users
+      to identify the product with digital elements affected, the impacts of the vulnerabilities, their
+      severity and clear and accessible information helping users to remediate the vulnerabilities; in
+      duly justified cases, where manufacturers consider the security risks of publication to outweigh
+      the security benefits, they may delay making public information regarding a fixed vulnerability
+      until after users have been given the possibility to apply the relevant patch;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: po udostępnieniu aktualizacji zabezpieczeń – udostępniania i publicznego ujawniania informacji
+      o naprawionych podatnościach, w tym opisu podatności, informacji pozwalających użytkownikom zidentyfikować
+      produkt z elementami cyfrowymi, którego te podatności dotyczą, skutków podatności i ich dotkliwości,
+      a także jasnych i dostępnych informacji pomagających użytkownikom wyeliminować podatności; w należycie
+      uzasadnionych przypadkach, jeżeli producenci uznają, że ryzyko dla bezpieczeństwa związane z publikacją
+      przewyższa korzyści w zakresie bezpieczeństwa, mogą opóźnić podanie do wiadomości publicznej informacji
+      o naprawionych podatnościach do czasu, gdy użytkownicy będą mogli wprowadzić odpowiednią poprawkę
+      (patch);
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions:
+    - The severity scale is not specified; CVSS is an assumption. [VERIFY against harmonised standard]
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-05
+  annex: I
+  part: II
+  point: '5'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: documentary
+  status: verified
+  citation:
+    en: put in place and enforce a policy on coordinated vulnerability disclosure;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: wprowadzania i egzekwowania polityki skoordynowanego ujawniania podatności;
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-06
+  annex: I
+  part: II
+  point: '6'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: documentary
+  status: verified
+  citation:
+    en: take measures to facilitate the sharing of information about potential vulnerabilities in their
+      product with digital elements as well as in third-party components contained in that product, including
+      by providing a contact address for the reporting of the vulnerabilities discovered in the product
+      with digital elements;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: przyjmowania środków ułatwiających wymianę informacji o potencjalnych podatnościach w ich produkcie
+      z elementami cyfrowymi, a także w komponentach strony trzeciej zawartych w tym produkcie, w tym
+      przez udostępnienie adresu do kontaktu służącego do zgłaszania podatności wykrytych w produkcie
+      z elementami cyfrowymi;
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions: []
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-07
+  annex: I
+  part: II
+  point: '7'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: automatable
+  status: verified
+  citation:
+    en: provide for mechanisms to securely distribute updates for products with digital elements to ensure
+      that vulnerabilities are fixed or mitigated in a timely manner and, where applicable for security
+      updates, in an automatic manner;
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniania mechanizmów bezpiecznej dystrybucji aktualizacji zabezpieczeń produktów z elementami
+      cyfrowymi w celu zapewnienia naprawy lub ograniczenia podatności w odpowiednim czasie, a w przypadku
+      aktualizacji zabezpieczeń – automatycznie;
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions:
+    - '''Securely distribute'' does not mandate a signing or transport scheme. [VERIFY against harmonised
+      standard]'
+  supersedes: null
+  superseded_by: null
+- id: CRA-A1-P2-08
+  annex: I
+  part: II
+  point: '8'
+  subpoint: null
+  type: vulnerability-handling
+  verifiability: manual
+  status: verified
+  citation:
+    en: ensure that, where security updates are available to address identified security issues, they
+      are disseminated without delay and, unless otherwise agreed between a manufacturer and a business
+      user in relation to a tailor-made product with digital elements, free of charge, accompanied by
+      advisory messages providing users with the relevant information, including on potential action to
+      be taken.
+    source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847
+    retrieved: '2026-07-24'
+  translation:
+    pl: zapewniania – gdy dostępne są aktualizacje zabezpieczeń służące rozwiązaniu zidentyfikowanych
+      problemów bezpieczeństwa – ich rozpowszechniania bezzwłocznie i bezpłatnie, chyba że producent i
+      użytkownik biznesowy uzgodnią inaczej w odniesieniu do produktu z elementami cyfrowymi dostosowanego
+      do indywidualnych potrzeb, wraz z komunikatami doradczymi zawierającymi odpowiednie informacje dla
+      użytkowników, w tym o potencjalnych działaniach, które należy podjąć.
+  interpretation:
+    split_rationale: One record per numbered point; Part II has no lettered sub-points.
+    open_questions:
+    - '''Without delay'' has no stated threshold, as in point 2. [VERIFY against harmonised standard]'
+  supersedes: null
+  superseded_by: null
