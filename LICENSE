@@ -1,0 +1,37 @@
+# Licensing
+
+This repository is dual-licensed by content type.
+
+## Code — Apache License 2.0
+
+`SPDX-License-Identifier: Apache-2.0`
+
+Applies to: `src/`, `tests/`, `.github/`, `pyproject.toml`.
+
+Chosen for the explicit patent grant, which removes a common blocker for adoption inside
+companies.
+
+Canonical text: https://www.apache.org/licenses/LICENSE-2.0.txt
+
+## Catalogue data — Creative Commons Attribution 4.0 International
+
+`SPDX-License-Identifier: CC-BY-4.0`
+
+Applies to: `catalogue/`, `mappings/`, `schema/`, and the documentation.
+
+Chosen because attribution keeps the trail back to the source text intact — which is the whole
+point of a citation catalogue.
+
+Canonical text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+## Quoted legislative text
+
+Text quoted from Regulation (EU) 2024/2847 in `citation` fields is reproduced from EUR-Lex and
+is not covered by either licence above. Reuse terms are recorded in `catalogue/SOURCES.md` and
+are currently **unverified**.
+
+---
+
+**TODO before first public release:** drop the full canonical texts of both licences into
+`LICENSES/Apache-2.0.txt` and `LICENSES/CC-BY-4.0.txt`. Linking is adequate for a working
+repository; shipping the full text is expected of a published one.

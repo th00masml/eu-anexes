@@ -1,0 +1,6 @@
+# Normalise line endings in the repository. Determinism matters here: the OSCAL export is
+# asserted byte-identical across runs, and a CRLF/LF mismatch between contributors would make
+# that test fail for reasons that have nothing to do with the catalogue.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
