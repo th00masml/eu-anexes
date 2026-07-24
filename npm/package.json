@@ -1,0 +1,34 @@
+{
+  "name": "@cra/controls",
+  "version": "0.0.0",
+  "description": "Annex I and II of the Cyber Resilience Act (Regulation (EU) 2024/2847) as a machine-readable control catalogue with stable, citable identifiers. Not legal advice; not a conformity assessment.",
+  "keywords": ["cra", "cyber-resilience-act", "compliance", "oscal", "sbom", "cwe"],
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./catalogue.json": "./catalogue.json",
+    "./oscal-catalog.json": "./oscal-catalog.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "catalogue.json",
+    "oscal-catalog.json",
+    "DISCLAIMER.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "prepack": "node build-npm.mjs",
+    "verify": "node build-npm.mjs verify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/cra-controls.git"
+  }
+}
