@@ -1,0 +1,232 @@
+{
+  "$defs": {
+    "Annex": {
+      "description": "Annexes of Regulation (EU) 2024/2847.",
+      "enum": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI",
+        "VII",
+        "VIII"
+      ],
+      "title": "Annex",
+      "type": "string"
+    },
+    "Citation": {
+      "additionalProperties": false,
+      "description": "The quoted source text. A record without this is not a catalogue entry.",
+      "properties": {
+        "en": {
+          "description": "Verbatim text of the requirement, quoted from the English language version.",
+          "minLength": 1,
+          "title": "En",
+          "type": "string"
+        },
+        "retrieved": {
+          "description": "Date the text was retrieved from source_url.",
+          "format": "date",
+          "title": "Retrieved",
+          "type": "string"
+        },
+        "source_url": {
+          "description": "URL of the source the text was quoted from.",
+          "format": "uri",
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "en",
+        "source_url",
+        "retrieved"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Interpretation": {
+      "additionalProperties": false,
+      "description": "Where the authorial decisions are recorded.\n\nSplitting a legal text into atoms is a judgement call; two competent people would split\ndifferently. ``split_rationale`` is required so a reader can reconstruct the reasoning\nrather than guess at it.",
+      "properties": {
+        "open_questions": {
+          "description": "Ambiguities left unresolved, ideally carrying a [VERIFY] marker.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Open Questions",
+          "type": "array"
+        },
+        "split_rationale": {
+          "description": "Why this record covers exactly this much of the source text.",
+          "minLength": 1,
+          "title": "Split Rationale",
+          "type": "string"
+        }
+      },
+      "required": [
+        "split_rationale"
+      ],
+      "title": "Interpretation",
+      "type": "object"
+    },
+    "Part": {
+      "description": "Parts within an annex. Only Annex I is known to be divided into parts.",
+      "enum": [
+        "I",
+        "II"
+      ],
+      "title": "Part",
+      "type": "string"
+    },
+    "RequirementType": {
+      "enum": [
+        "product-property",
+        "vulnerability-handling",
+        "user-information"
+      ],
+      "title": "RequirementType",
+      "type": "string"
+    },
+    "Status": {
+      "enum": [
+        "draft",
+        "verified",
+        "withdrawn"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "Translation": {
+      "additionalProperties": false,
+      "description": "Language versions other than English.\n\n``pl`` must be taken from the official Polish language version on EUR-Lex. Machine\ntranslation of the English text is not acceptable and must never be recorded here.",
+      "properties": {
+        "pl": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pl"
+        }
+      },
+      "title": "Translation",
+      "type": "object"
+    },
+    "Verifiability": {
+      "enum": [
+        "automatable",
+        "manual",
+        "documentary"
+      ],
+      "title": "Verifiability",
+      "type": "string"
+    }
+  },
+  "$id": "https://github.com/OWNER/cra-controls/schema/requirement.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "annex": {
+      "$ref": "#/$defs/Annex"
+    },
+    "citation": {
+      "$ref": "#/$defs/Citation"
+    },
+    "id": {
+      "pattern": "^CRA-A[1-8](?:-P[12])?-(?:0[1-9]|[1-9][0-9])[a-z]?$",
+      "title": "Id",
+      "type": "string"
+    },
+    "interpretation": {
+      "$ref": "#/$defs/Interpretation"
+    },
+    "part": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Part"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "point": {
+      "description": "Point number as printed in the source, without parentheses.",
+      "pattern": "^[1-9][0-9]?$",
+      "title": "Point",
+      "type": "string"
+    },
+    "status": {
+      "$ref": "#/$defs/Status",
+      "default": "draft"
+    },
+    "subpoint": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z]$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Subpoint"
+    },
+    "superseded_by": {
+      "anyOf": [
+        {
+          "pattern": "^CRA-A[1-8](?:-P[12])?-(?:0[1-9]|[1-9][0-9])[a-z]?$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Superseded By"
+    },
+    "supersedes": {
+      "anyOf": [
+        {
+          "pattern": "^CRA-A[1-8](?:-P[12])?-(?:0[1-9]|[1-9][0-9])[a-z]?$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supersedes"
+    },
+    "translation": {
+      "$ref": "#/$defs/Translation"
+    },
+    "type": {
+      "$ref": "#/$defs/RequirementType"
+    },
+    "verifiability": {
+      "$ref": "#/$defs/Verifiability"
+    }
+  },
+  "required": [
+    "id",
+    "annex",
+    "point",
+    "type",
+    "verifiability",
+    "citation",
+    "interpretation"
+  ],
+  "title": "CRA requirement record",
+  "type": "object"
+}
