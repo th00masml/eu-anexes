@@ -1,0 +1,3573 @@
+{
+  "catalog": {
+    "groups": [
+      {
+        "controls": [
+          {
+            "id": "CRA-A1-P1-01",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/657.html",
+                "rel": "related",
+                "text": "CWE-657 Violation of Secure Design Principles (editorial mapping, confidence: low)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-01_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "Products with digital elements shall be designed, developed and produced in such a way that they ensure an appropriate level of cybersecurity based on the risks."
+              },
+              {
+                "id": "CRA-A1-P1-01_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "Produkty z elementami cyfrowymi należy projektować, opracowywać i produkować tak, by zapewniały odpowiedni poziom cyberbezpieczeństwa stosownie do ryzyka;"
+              },
+              {
+                "id": "CRA-A1-P1-01_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; point (1) is a free-standing general obligation."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-01"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "1"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "Products with digital elements shall be designed, developed and produced in such a way that they..."
+          },
+          {
+            "id": "CRA-A1-P1-02",
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "On the basis of the cybersecurity risk assessment referred to in Article 13(2) and where applicable, products with digital elements shall:"
+              },
+              {
+                "id": "CRA-A1-P1-02_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "Na podstawie oceny ryzyka w cyberprzestrzeni, o której mowa w art. 13 ust. 2, i w stosownych przypadkach produkty z elementami cyfrowymi:"
+              },
+              {
+                "id": "CRA-A1-P1-02_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nThe chapeau of point (2), kept as its own record because it conditions all thirteen sub-points on the Article 13(2) risk assessment and on 'where applicable'. Folding it into each sub-point would make those citations non-verbatim; dropping it would lose a material qualifier."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "On the basis of the cybersecurity risk assessment referred to in Article 13(2) and where..."
+          },
+          {
+            "id": "CRA-A1-P1-02a",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1104.html",
+                "rel": "related",
+                "text": "CWE-1104 Use of Unmaintained Third Party Components (editorial mapping, confidence: low)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1395.html",
+                "rel": "related",
+                "text": "CWE-1395 Dependency on Vulnerable Third-Party Component (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02a_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "be made available on the market without known exploitable vulnerabilities;"
+              },
+              {
+                "id": "CRA-A1-P1-02a_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "są udostępniane bez żadnych znanych i możliwych do wykorzystania podatności;"
+              },
+              {
+                "id": "CRA-A1-P1-02a_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\n'Known exploitable' is relative to public knowledge at a moment in time; the Act names no reference source and no cut-off. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02a"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "a"
+              }
+            ],
+            "title": "be made available on the market without known exploitable vulnerabilities"
+          },
+          {
+            "id": "CRA-A1-P1-02b",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1188.html",
+                "rel": "related",
+                "text": "CWE-1188 Initialization of a Resource with an Insecure Default (editorial mapping, confidence: high)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1392.html",
+                "rel": "related",
+                "text": "CWE-1392 Use of Default Credentials (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/276.html",
+                "rel": "related",
+                "text": "CWE-276 Incorrect Default Permissions (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02b_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "be made available on the market with a secure by default configuration, unless otherwise agreed between manufacturer and business user in relation to a tailor-made product with digital elements, including the possibility to reset the product to its original state;"
+              },
+              {
+                "id": "CRA-A1-P1-02b_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "są udostępniane na rynku w bezpiecznej konfiguracji domyślnej, obejmującej możliwość zresetowania produktu do stanu pierwotnego, chyba że producent i użytkownik biznesowy uzgodnią inaczej w odniesieniu do produktu z elementami cyfrowymi dostosowanego do indywidualnych potrzeb;"
+              },
+              {
+                "id": "CRA-A1-P1-02b_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\n'Secure by default configuration' has no technical threshold in the Act. cra-reference-device encodes one reading of it as an executable test. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02b"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "b"
+              }
+            ],
+            "title": "be made available on the market with a secure by default configuration, unless otherwise agreed..."
+          },
+          {
+            "id": "CRA-A1-P1-02c",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1277.html",
+                "rel": "related",
+                "text": "CWE-1277 Firmware Not Updateable (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1329.html",
+                "rel": "related",
+                "text": "CWE-1329 Reliance on Component That is Not Updateable (editorial mapping, confidence: high)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02c_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "ensure that vulnerabilities can be addressed through security updates, including, where applicable, through automatic security updates that are installed within an appropriate timeframe enabled as a default setting, with a clear and easy-to-use opt-out mechanism, through the notification of available updates to users, and the option to temporarily postpone them;"
+              },
+              {
+                "id": "CRA-A1-P1-02c_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniają możliwość eliminowania podatności przez aktualizacje zabezpieczeń, w tym w stosownych przypadkach automatyczne aktualizacje zabezpieczeń instalowane w odpowiednim czasie dzięki ustawieniom domyślnym, z jasnym i łatwym do zastosowania mechanizmem opt-out oraz z powiadamianiem użytkowników o dostępnych aktualizacjach oraz możliwości ich tymczasowego odroczenia;"
+              },
+              {
+                "id": "CRA-A1-P1-02c_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\n'Appropriate timeframe' for automatic security updates is not quantified. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02c"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "c"
+              }
+            ],
+            "title": "ensure that vulnerabilities can be addressed through security updates, including, where applicable..."
+          },
+          {
+            "id": "CRA-A1-P1-02d",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/284.html",
+                "rel": "related",
+                "text": "CWE-284 Improper Access Control (editorial mapping, confidence: high)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/287.html",
+                "rel": "related",
+                "text": "CWE-287 Improper Authentication (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/862.html",
+                "rel": "related",
+                "text": "CWE-862 Missing Authorization (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02d_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "ensure protection from unauthorised access by appropriate control mechanisms, including but not limited to authentication, identity or access management systems, and report on possible unauthorised access;"
+              },
+              {
+                "id": "CRA-A1-P1-02d_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniają ochronę przed nieuprawnionym dostępem dzięki odpowiednim mechanizmom kontroli, w tym między innymi systemom uwierzytelniania, identyfikacji lub zarządzania dostępem, a także raportowania o potencjalnym nieuprawnionym dostępie;"
+              },
+              {
+                "id": "CRA-A1-P1-02d_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02d"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "d"
+              }
+            ],
+            "title": "ensure protection from unauthorised access by appropriate control mechanisms, including but not..."
+          },
+          {
+            "id": "CRA-A1-P1-02e",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/311.html",
+                "rel": "related",
+                "text": "CWE-311 Missing Encryption of Sensitive Data (editorial mapping, confidence: high)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/312.html",
+                "rel": "related",
+                "text": "CWE-312 Cleartext Storage of Sensitive Information (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/319.html",
+                "rel": "related",
+                "text": "CWE-319 Cleartext Transmission of Sensitive Information (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02e_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "protect the confidentiality of stored, transmitted or otherwise processed data, personal or other, such as by encrypting relevant data at rest or in transit by state of the art mechanisms, and by using other technical means;"
+              },
+              {
+                "id": "CRA-A1-P1-02e_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniają ochronę poufności przechowywanych, przekazywanych lub w inny sposób przetwarzanych danych, w tym danych osobowych lub innych, w tym przez szyfrowanie odpowiednich danych odłożonych lub danych przesyłanych z wykorzystaniem najnowocześniejszych mechanizmów oraz przez zastosowanie innych środków technicznych;"
+              },
+              {
+                "id": "CRA-A1-P1-02e_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\n'State of the art mechanisms' is not enumerated. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02e"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "e"
+              }
+            ],
+            "title": "protect the confidentiality of stored, transmitted or otherwise processed data, personal or other..."
+          },
+          {
+            "id": "CRA-A1-P1-02f",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/345.html",
+                "rel": "related",
+                "text": "CWE-345 Insufficient Verification of Data Authenticity (editorial mapping, confidence: high)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/353.html",
+                "rel": "related",
+                "text": "CWE-353 Missing Support for Integrity Check (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02f_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "protect the integrity of stored, transmitted or otherwise processed data, personal or other, commands, programs and configuration against any manipulation or modification not authorised by the user, and report on corruptions;"
+              },
+              {
+                "id": "CRA-A1-P1-02f_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniają ochronę integralności przechowywanych, przekazywanych lub w inny sposób przetwarzanych danych, w tym danych osobowych lub innych, komend, programów i konfiguracji przed wszelką manipulacją lub modyfikacją nieautoryzowaną przez użytkownika, a także powiadamiają o uszkodzeniach danych;"
+              },
+              {
+                "id": "CRA-A1-P1-02f_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02f"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "f"
+              }
+            ],
+            "title": "protect the integrity of stored, transmitted or otherwise processed data, personal or other..."
+          },
+          {
+            "id": "CRA-A1-P1-02g",
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02g_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "process only data, personal or other, that are adequate, relevant and limited to what is necessary in relation to the intended purpose of the product with digital elements (data minimisation);"
+              },
+              {
+                "id": "CRA-A1-P1-02g_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "przetwarzają tylko te dane, w tym dane osobowe lub inne, które są adekwatne, stosowne oraz ograniczone do tego, co niezbędne w związku z przeznaczeniem produktu z elementami cyfrowymi (minimalizacja danych);"
+              },
+              {
+                "id": "CRA-A1-P1-02g_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02g"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "g"
+              }
+            ],
+            "title": "process only data, personal or other, that are adequate, relevant and limited to what is necessary..."
+          },
+          {
+            "id": "CRA-A1-P1-02h",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/400.html",
+                "rel": "related",
+                "text": "CWE-400 Uncontrolled Resource Consumption (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/770.html",
+                "rel": "related",
+                "text": "CWE-770 Allocation of Resources Without Limits or Throttling (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02h_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "protect the availability of essential and basic functions, also after an incident, including through resilience and mitigation measures against denial-of-service attacks;"
+              },
+              {
+                "id": "CRA-A1-P1-02h_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniają ochronę dostępności najważniejszych i podstawowych funkcji, również po incydencie, w tym dzięki odporności na ataki typu „odmowa usługi” i środkom łagodzącym ich skutki;"
+              },
+              {
+                "id": "CRA-A1-P1-02h_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\n'Essential and basic functions' is not defined; the scoping is left to the manufacturer. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02h"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "h"
+              }
+            ],
+            "title": "protect the availability of essential and basic functions, also after an incident, including..."
+          },
+          {
+            "id": "CRA-A1-P1-02i",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/405.html",
+                "rel": "related",
+                "text": "CWE-405 Asymmetric Resource Consumption (Amplification) (editorial mapping, confidence: low)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/406.html",
+                "rel": "related",
+                "text": "CWE-406 Insufficient Control of Network Message Volume (Network Amplification) (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02i_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "minimise the negative impact by the products themselves or connected devices on the availability of services provided by other devices or networks;"
+              },
+              {
+                "id": "CRA-A1-P1-02i_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "minimalizują negatywny wpływ samych produktów lub urządzeń podłączonych do internetu na dostępność usług dostarczanych przez inne urządzenia lub sieci;"
+              },
+              {
+                "id": "CRA-A1-P1-02i_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02i"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "i"
+              }
+            ],
+            "title": "minimise the negative impact by the products themselves or connected devices on the availability of..."
+          },
+          {
+            "id": "CRA-A1-P1-02j",
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02j_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "be designed, developed and produced to limit attack surfaces, including external interfaces;"
+              },
+              {
+                "id": "CRA-A1-P1-02j_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "są projektowane, opracowywane i produkowane tak, by ograniczyć powierzchnię ataku, w tym interfejsów zewnętrznych;"
+              },
+              {
+                "id": "CRA-A1-P1-02j_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\n'Limit attack surfaces' sets no measurable target. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02j"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "j"
+              }
+            ],
+            "title": "be designed, developed and produced to limit attack surfaces, including external interfaces"
+          },
+          {
+            "id": "CRA-A1-P1-02k",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/693.html",
+                "rel": "related",
+                "text": "CWE-693 Protection Mechanism Failure (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02k_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "be designed, developed and produced to reduce the impact of an incident using appropriate exploitation mitigation mechanisms and techniques;"
+              },
+              {
+                "id": "CRA-A1-P1-02k_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "są projektowane, opracowywane i produkowane tak, by zmniejszyć wpływ incydentu przy użyciu odpowiednich mechanizmów i technik łagodzenia skutków wykorzystania;"
+              },
+              {
+                "id": "CRA-A1-P1-02k_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02k"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "k"
+              }
+            ],
+            "title": "be designed, developed and produced to reduce the impact of an incident using appropriate..."
+          },
+          {
+            "id": "CRA-A1-P1-02l",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/223.html",
+                "rel": "related",
+                "text": "CWE-223 Omission of Security-relevant Information (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/778.html",
+                "rel": "related",
+                "text": "CWE-778 Insufficient Logging (editorial mapping, confidence: high)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02l_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "provide security related information by recording and monitoring relevant internal activity, including the access to or modification of data, services or functions, with an opt-out mechanism for the user;"
+              },
+              {
+                "id": "CRA-A1-P1-02l_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "dostarczają informacje związane z bezpieczeństwem dzięki rejestrowaniu i monitorowaniu odpowiedniej aktywności wewnętrznej, w tym dostępu do danych, usług lub funkcji lub ich modyfikacji, z mechanizmem opt-out dla użytkownika;"
+              },
+              {
+                "id": "CRA-A1-P1-02l_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it.\n\nThe required user opt-out can conflict with retaining security evidence; the Act does not resolve the tension. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02l"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "l"
+              }
+            ],
+            "title": "provide security related information by recording and monitoring relevant internal activity..."
+          },
+          {
+            "id": "CRA-A1-P1-02m",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1266.html",
+                "rel": "related",
+                "text": "CWE-1266 Improper Scrubbing of Sensitive Data from Decommissioned Device (editorial mapping, confidence: high)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/212.html",
+                "rel": "related",
+                "text": "CWE-212 Improper Removal of Sensitive Information Before Storage or Transfer (editorial mapping, confidence: medium)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/459.html",
+                "rel": "related",
+                "text": "CWE-459 Incomplete Cleanup (editorial mapping, confidence: medium)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P1-02m_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "provide the possibility for users to securely and easily remove on a permanent basis all data and settings and, where such data can be transferred to other products or systems, ensure that this is done in a secure manner."
+              },
+              {
+                "id": "CRA-A1-P1-02m_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "dają użytkownikom możliwość bezpiecznego i łatwego usuwania na stałe wszystkich danych i ustawień, a jeżeli takie dane mogą być przekazywane do innych produktów lub systemów, zapewniają, że odbywa się to bezpiecznie."
+              },
+              {
+                "id": "CRA-A1-P1-02m_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point. The obligation is conditioned by the chapeau in CRA-A1-P1-02 and must be read together with it."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P1-02m"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "m"
+              }
+            ],
+            "title": "provide the possibility for users to securely and easily remove on a permanent basis all data and..."
+          }
+        ],
+        "id": "cra-a1-p1",
+        "title": "Annex I Part I — Cybersecurity requirements relating to the properties of products with digital elements"
+      },
+      {
+        "controls": [
+          {
+            "id": "CRA-A1-P2-01",
+            "links": [
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1104.html",
+                "rel": "related",
+                "text": "CWE-1104 Use of Unmaintained Third Party Components (editorial mapping, confidence: low)"
+              },
+              {
+                "href": "https://cwe.mitre.org/data/definitions/1395.html",
+                "rel": "related",
+                "text": "CWE-1395 Dependency on Vulnerable Third-Party Component (editorial mapping, confidence: low)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CRA-A1-P2-01_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "identify and document vulnerabilities and components contained in products with digital elements, including by drawing up a software bill of materials in a commonly used and machine-readable format covering at the very least the top-level dependencies of the products;"
+              },
+              {
+                "id": "CRA-A1-P2-01_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "identyfikowania i dokumentowania podatności i komponentów zawartych w produkcie z elementami cyfrowymi, w tym przez sporządzenie zestawienia podstawowych materiałów do produkcji oprogramowania w powszechnie używanym formacie nadającym się do odczytu maszynowego, obejmującego co najmniej zależności najwyższego poziomu produktów;"
+              },
+              {
+                "id": "CRA-A1-P2-01_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points.\n\nThe Act gives no technical definition of 'top-level dependencies'. cra-sbom-gate reads it as the set reachable by depends-on from the graph root. [VERIFY against harmonised standard]\n\n'Commonly used and machine-readable format' is not enumerated; CycloneDX and SPDX are an assumption. [VERIFY against harmonised standard]\n\nThe wording is 'at the very least' the top-level dependencies, so this scope is a floor rather than a target."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-01"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "1"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "identify and document vulnerabilities and components contained in products with digital elements..."
+          },
+          {
+            "id": "CRA-A1-P2-02",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-02_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "in relation to the risks posed to products with digital elements, address and remediate vulnerabilities without delay, including by providing security updates; where technically feasible, new security updates shall be provided separately from functionality updates;"
+              },
+              {
+                "id": "CRA-A1-P2-02_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "w odniesieniu do ryzyka, jakie stwarzają produkty z elementami cyfrowymi – bezzwłocznego reagowania na podatności i ich eliminowania, w tym przez udostępnianie aktualizacji zabezpieczeń; jeżeli jest to technicznie wykonalne, nowe aktualizacje zabezpieczeń dostarcza się oddzielnie od aktualizacji funkcji;"
+              },
+              {
+                "id": "CRA-A1-P2-02_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points.\n\n'Without delay' has no stated threshold. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-02"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "in relation to the risks posed to products with digital elements, address and remediate..."
+          },
+          {
+            "id": "CRA-A1-P2-03",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-03_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "apply effective and regular tests and reviews of the security of the product with digital elements;"
+              },
+              {
+                "id": "CRA-A1-P2-03_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "przeprowadzania skutecznych i regularnych testów i przeglądów bezpieczeństwa produktu z elementami cyfrowymi;"
+              },
+              {
+                "id": "CRA-A1-P2-03_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points.\n\n'Effective and regular' sets neither a method nor a cadence. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-03"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "3"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "apply effective and regular tests and reviews of the security of the product with digital elements"
+          },
+          {
+            "id": "CRA-A1-P2-04",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-04_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "once a security update has been made available, share and publicly disclose information about fixed vulnerabilities, including a description of the vulnerabilities, information allowing users to identify the product with digital elements affected, the impacts of the vulnerabilities, their severity and clear and accessible information helping users to remediate the vulnerabilities; in duly justified cases, where manufacturers consider the security risks of publication to outweigh the security benefits, they may delay making public information regarding a fixed vulnerability until after users have been given the possibility to apply the relevant patch;"
+              },
+              {
+                "id": "CRA-A1-P2-04_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "po udostępnieniu aktualizacji zabezpieczeń – udostępniania i publicznego ujawniania informacji o naprawionych podatnościach, w tym opisu podatności, informacji pozwalających użytkownikom zidentyfikować produkt z elementami cyfrowymi, którego te podatności dotyczą, skutków podatności i ich dotkliwości, a także jasnych i dostępnych informacji pomagających użytkownikom wyeliminować podatności; w należycie uzasadnionych przypadkach, jeżeli producenci uznają, że ryzyko dla bezpieczeństwa związane z publikacją przewyższa korzyści w zakresie bezpieczeństwa, mogą opóźnić podanie do wiadomości publicznej informacji o naprawionych podatnościach do czasu, gdy użytkownicy będą mogli wprowadzić odpowiednią poprawkę (patch);"
+              },
+              {
+                "id": "CRA-A1-P2-04_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points.\n\nThe severity scale is not specified; CVSS is an assumption. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-04"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "4"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "once a security update has been made available, share and publicly disclose information about fixed..."
+          },
+          {
+            "id": "CRA-A1-P2-05",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-05_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "put in place and enforce a policy on coordinated vulnerability disclosure;"
+              },
+              {
+                "id": "CRA-A1-P2-05_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "wprowadzania i egzekwowania polityki skoordynowanego ujawniania podatności;"
+              },
+              {
+                "id": "CRA-A1-P2-05_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-05"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "5"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "put in place and enforce a policy on coordinated vulnerability disclosure"
+          },
+          {
+            "id": "CRA-A1-P2-06",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-06_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "take measures to facilitate the sharing of information about potential vulnerabilities in their product with digital elements as well as in third-party components contained in that product, including by providing a contact address for the reporting of the vulnerabilities discovered in the product with digital elements;"
+              },
+              {
+                "id": "CRA-A1-P2-06_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "przyjmowania środków ułatwiających wymianę informacji o potencjalnych podatnościach w ich produkcie z elementami cyfrowymi, a także w komponentach strony trzeciej zawartych w tym produkcie, w tym przez udostępnienie adresu do kontaktu służącego do zgłaszania podatności wykrytych w produkcie z elementami cyfrowymi;"
+              },
+              {
+                "id": "CRA-A1-P2-06_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-06"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "6"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "take measures to facilitate the sharing of information about potential vulnerabilities in their..."
+          },
+          {
+            "id": "CRA-A1-P2-07",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-07_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "provide for mechanisms to securely distribute updates for products with digital elements to ensure that vulnerabilities are fixed or mitigated in a timely manner and, where applicable for security updates, in an automatic manner;"
+              },
+              {
+                "id": "CRA-A1-P2-07_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniania mechanizmów bezpiecznej dystrybucji aktualizacji zabezpieczeń produktów z elementami cyfrowymi w celu zapewnienia naprawy lub ograniczenia podatności w odpowiednim czasie, a w przypadku aktualizacji zabezpieczeń – automatycznie;"
+              },
+              {
+                "id": "CRA-A1-P2-07_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points.\n\n'Securely distribute' does not mandate a signing or transport scheme. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-07"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "7"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "automatable"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "provide for mechanisms to securely distribute updates for products with digital elements to ensure..."
+          },
+          {
+            "id": "CRA-A1-P2-08",
+            "parts": [
+              {
+                "id": "CRA-A1-P2-08_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "ensure that, where security updates are available to address identified security issues, they are disseminated without delay and, unless otherwise agreed between a manufacturer and a business user in relation to a tailor-made product with digital elements, free of charge, accompanied by advisory messages providing users with the relevant information, including on potential action to be taken."
+              },
+              {
+                "id": "CRA-A1-P2-08_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "zapewniania – gdy dostępne są aktualizacje zabezpieczeń służące rozwiązaniu zidentyfikowanych problemów bezpieczeństwa – ich rozpowszechniania bezzwłocznie i bezpłatnie, chyba że producent i użytkownik biznesowy uzgodnią inaczej w odniesieniu do produktu z elementami cyfrowymi dostosowanego do indywidualnych potrzeb, wraz z komunikatami doradczymi zawierającymi odpowiednie informacje dla użytkowników, w tym o potencjalnych działaniach, które należy podjąć."
+              },
+              {
+                "id": "CRA-A1-P2-08_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point; Part II has no lettered sub-points.\n\n'Without delay' has no stated threshold, as in point 2. [VERIFY against harmonised standard]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A1-P2-08"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "I"
+              },
+              {
+                "name": "part",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "manual"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "ensure that, where security updates are available to address identified security issues, they are..."
+          }
+        ],
+        "id": "cra-a1-p2",
+        "title": "Annex I Part II — Vulnerability handling requirements"
+      },
+      {
+        "controls": [
+          {
+            "id": "CRA-A2-01",
+            "parts": [
+              {
+                "id": "CRA-A2-01_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "the name, registered trade name or registered trademark of the manufacturer, and the postal address, the email address or other digital contact as well as, where available, the website at which the manufacturer can be contacted;"
+              },
+              {
+                "id": "CRA-A2-01_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "imię i nazwisko lub nazwa, zarejestrowana nazwa handlowa lub zarejestrowany znak towarowy producenta oraz adres pocztowy, adres e-mail lub inna cyfrowa forma kontaktu, a jeżeli jest dostępna – również strona internetowa, za pomocą której można skontaktować się z producentem;"
+              },
+              {
+                "id": "CRA-A2-01_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-01"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "1"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "the name, registered trade name or registered trademark of the manufacturer, and the postal..."
+          },
+          {
+            "id": "CRA-A2-02",
+            "parts": [
+              {
+                "id": "CRA-A2-02_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "the single point of contact where information about vulnerabilities of the product with digital elements can be reported and received, and where the manufacturer’s policy on coordinated vulnerability disclosure can be found;"
+              },
+              {
+                "id": "CRA-A2-02_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "pojedynczy punkt kontaktowy, w którym można zgłosić i otrzymać informacje o podatnościach produktu z elementami cyfrowymi oraz o tym, gdzie można się zapoznać z polityką producenta w zakresie skoordynowanego ujawniania podatności;"
+              },
+              {
+                "id": "CRA-A2-02_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-02"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "the single point of contact where information about vulnerabilities of the product with digital..."
+          },
+          {
+            "id": "CRA-A2-03",
+            "parts": [
+              {
+                "id": "CRA-A2-03_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "name and type and any additional information enabling the unique identification of the product with digital elements;"
+              },
+              {
+                "id": "CRA-A2-03_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "nazwa i rodzaj oraz wszelkie dodatkowe informacje umożliwiające jednoznaczną identyfikację produktu z elementami cyfrowymi;"
+              },
+              {
+                "id": "CRA-A2-03_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-03"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "3"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "name and type and any additional information enabling the unique identification of the product with..."
+          },
+          {
+            "id": "CRA-A2-04",
+            "parts": [
+              {
+                "id": "CRA-A2-04_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "the intended purpose of the product with digital elements, including the security environment provided by the manufacturer, as well as the product’s essential functionalities and information about the security properties;"
+              },
+              {
+                "id": "CRA-A2-04_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "przeznaczenie produktu z elementami cyfrowymi, w tym środowisko bezpieczeństwa zapewnione przez producenta, a także zasadnicze funkcje produktu i informacje o zabezpieczeniach;"
+              },
+              {
+                "id": "CRA-A2-04_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-04"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "4"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "the intended purpose of the product with digital elements, including the security environment..."
+          },
+          {
+            "id": "CRA-A2-05",
+            "parts": [
+              {
+                "id": "CRA-A2-05_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "any known or foreseeable circumstance, related to the use of the product with digital elements in accordance with its intended purpose or under conditions of reasonably foreseeable misuse, which may lead to significant cybersecurity risks;"
+              },
+              {
+                "id": "CRA-A2-05_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "wszelkie znane lub dające się przewidzieć okoliczności wykorzystania produktu z elementami cyfrowymi zgodnie z przeznaczeniem lub w warunkach racjonalnie przewidywalnego niewłaściwego wykorzystania, które mogą powodować istotne ryzyko w cyberprzestrzeni;"
+              },
+              {
+                "id": "CRA-A2-05_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-05"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "5"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "any known or foreseeable circumstance, related to the use of the product with digital elements in..."
+          },
+          {
+            "id": "CRA-A2-06",
+            "parts": [
+              {
+                "id": "CRA-A2-06_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "where applicable, the internet address at which the EU declaration of conformity can be accessed;"
+              },
+              {
+                "id": "CRA-A2-06_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "w stosownych przypadkach adres strony internetowej, na której jest dostępna deklaracja zgodności UE;"
+              },
+              {
+                "id": "CRA-A2-06_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-06"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "6"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "where applicable, the internet address at which the EU declaration of conformity can be accessed"
+          },
+          {
+            "id": "CRA-A2-07",
+            "parts": [
+              {
+                "id": "CRA-A2-07_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "the type of technical security support offered by the manufacturer and the end-date of the support period during which users can expect vulnerabilities to be handled and to receive security updates;"
+              },
+              {
+                "id": "CRA-A2-07_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "rodzaj wsparcia technicznego w zakresie bezpieczeństwa oferowanego przez producenta oraz data zakończenia okresu wsparcia, przez który użytkownicy mogą spodziewać się, że podatności zostaną usunięte i otrzymywania aktualizacji zabezpieczeń;"
+              },
+              {
+                "id": "CRA-A2-07_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point.\n\nThe end-date of the support period interacts with the minimum support period in Article 13. [VERIFY: Article 13 paragraph number on EUR-Lex]"
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-07"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "7"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "the type of technical security support offered by the manufacturer and the end-date of the support..."
+          },
+          {
+            "id": "CRA-A2-08",
+            "parts": [
+              {
+                "id": "CRA-A2-08_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "detailed instructions or an internet address referring to such detailed instructions and information on:"
+              },
+              {
+                "id": "CRA-A2-08_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "szczegółowe instrukcje lub adres strony internetowej z takimi szczegółowymi instrukcjami oraz informacjami na temat:"
+              },
+              {
+                "id": "CRA-A2-08_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nThe chapeau of point 8, kept as its own record because it governs sub-points (a) to (f) and carries the 'or an internet address referring to such detailed instructions' alternative."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "detailed instructions or an internet address referring to such detailed instructions and..."
+          },
+          {
+            "id": "CRA-A2-08a",
+            "parts": [
+              {
+                "id": "CRA-A2-08a_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "the necessary measures during initial commissioning and throughout the lifetime of the product with digital elements to ensure its secure use;"
+              },
+              {
+                "id": "CRA-A2-08a_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "środków niezbędnych do zapewnienia bezpiecznego użytkowania produktu z elementami cyfrowymi przy pierwszym uruchomieniu oraz przez cały okres użytkowania;"
+              },
+              {
+                "id": "CRA-A2-08a_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point, read together with the chapeau in CRA-A2-08."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08a"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "a"
+              }
+            ],
+            "title": "the necessary measures during initial commissioning and throughout the lifetime of the product with..."
+          },
+          {
+            "id": "CRA-A2-08b",
+            "parts": [
+              {
+                "id": "CRA-A2-08b_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "how changes to the product with digital elements can affect the security of data;"
+              },
+              {
+                "id": "CRA-A2-08b_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "możliwego wpływu zmian w produkcie z elementami cyfrowymi na bezpieczeństwo danych;"
+              },
+              {
+                "id": "CRA-A2-08b_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point, read together with the chapeau in CRA-A2-08."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08b"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "b"
+              }
+            ],
+            "title": "how changes to the product with digital elements can affect the security of data"
+          },
+          {
+            "id": "CRA-A2-08c",
+            "parts": [
+              {
+                "id": "CRA-A2-08c_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "how security-relevant updates can be installed;"
+              },
+              {
+                "id": "CRA-A2-08c_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "sposobu instalowania aktualizacji istotnych dla bezpieczeństwa;"
+              },
+              {
+                "id": "CRA-A2-08c_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point, read together with the chapeau in CRA-A2-08."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08c"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "c"
+              }
+            ],
+            "title": "how security-relevant updates can be installed"
+          },
+          {
+            "id": "CRA-A2-08d",
+            "parts": [
+              {
+                "id": "CRA-A2-08d_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "the secure decommissioning of the product with digital elements, including information on how user data can be securely removed;"
+              },
+              {
+                "id": "CRA-A2-08d_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "bezpiecznego wycofania produktu z elementami cyfrowymi z użytku, w tym informacji o tym, jak bezpiecznie usunąć dane użytkownika;"
+              },
+              {
+                "id": "CRA-A2-08d_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point, read together with the chapeau in CRA-A2-08."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08d"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "d"
+              }
+            ],
+            "title": "the secure decommissioning of the product with digital elements, including information on how user..."
+          },
+          {
+            "id": "CRA-A2-08e",
+            "parts": [
+              {
+                "id": "CRA-A2-08e_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "how the default setting enabling the automatic installation of security updates, as required by Part I, point (2)(c), of Annex I, can be turned off;"
+              },
+              {
+                "id": "CRA-A2-08e_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "wyłączenia ustawień domyślnych umożliwiających automatyczną instalację aktualizacji zabezpieczeń, zgodnie z wymaganiami załącznika I część I pkt 2 lit. c);"
+              },
+              {
+                "id": "CRA-A2-08e_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point, read together with the chapeau in CRA-A2-08.\n\nCross-references Annex I Part I point (2)(c) -- CRA-A1-P1-02c in this catalogue."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08e"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "e"
+              }
+            ],
+            "title": "how the default setting enabling the automatic installation of security updates, as required by..."
+          },
+          {
+            "id": "CRA-A2-08f",
+            "parts": [
+              {
+                "id": "CRA-A2-08f_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "where the product with digital elements is intended for integration into other products with digital elements, the information necessary for the integrator to comply with the essential cybersecurity requirements set out in Annex I and the documentation requirements set out in Annex VII."
+              },
+              {
+                "id": "CRA-A2-08f_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "jeżeli produkt z elementami cyfrowymi ma być integrowany z innymi produktami z elementami cyfrowymi – informacje niezbędne osobie integrującej do spełnienia zasadniczych wymagań w zakresie cyberbezpieczeństwa określonych w załączniku I oraz wymagań dotyczących dokumentacji określonych w załączniku VII;"
+              },
+              {
+                "id": "CRA-A2-08f_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per lettered sub-point, read together with the chapeau in CRA-A2-08."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-08f"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "8"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              },
+              {
+                "name": "subpoint",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "f"
+              }
+            ],
+            "title": "where the product with digital elements is intended for integration into other products with..."
+          },
+          {
+            "id": "CRA-A2-09",
+            "parts": [
+              {
+                "id": "CRA-A2-09_smt",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "en"
+                  }
+                ],
+                "prose": "If the manufacturer decides to make available the software bill of materials to the user, information on where the software bill of materials can be accessed."
+              },
+              {
+                "id": "CRA-A2-09_smt.pl",
+                "name": "statement",
+                "props": [
+                  {
+                    "name": "language",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "pl"
+                  }
+                ],
+                "prose": "jeżeli producent zdecyduje, że udostępni użytkownikowi zestawienie podstawowych materiałów do produkcji oprogramowania, informacje o tym, gdzie można uzyskać dostęp do tego zestawienia."
+              },
+              {
+                "id": "CRA-A2-09_gdn",
+                "name": "guidance",
+                "props": [
+                  {
+                    "name": "editorial",
+                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "value": "true"
+                  }
+                ],
+                "prose": "Editorial note, not part of the Regulation. The following records how this requirement was split out of the source text and which terms the Act leaves undefined.\n\nOne record per numbered point.\n\nMaking the SBOM available to the user is optional here, which does not relieve the manufacturer of drawing one up under Annex I Part II point (1)."
+              }
+            ],
+            "props": [
+              {
+                "name": "label",
+                "value": "CRA-A2-09"
+              },
+              {
+                "name": "annex",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "II"
+              },
+              {
+                "name": "point",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "9"
+              },
+              {
+                "name": "verifiability",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "documentary"
+              },
+              {
+                "name": "status",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "verified"
+              },
+              {
+                "name": "source-url",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
+              },
+              {
+                "name": "retrieved",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "2026-07-24"
+              },
+              {
+                "name": "title-derivation",
+                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "value": "truncated-from-statement"
+              }
+            ],
+            "title": "If the manufacturer decides to make available the software bill of materials to the user..."
+          }
+        ],
+        "id": "cra-a2",
+        "title": "Annex II — Information and instructions to the user"
+      }
+    ],
+    "metadata": {
+      "last-modified": "2026-07-24T00:00:00+00:00",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "content-digest",
+          "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+          "value": "sha256:a5e8a778b8d17cdd0c77f094f9b9bf3c13e26a20cfcef916fa3af277f8a41562"
+        },
+        {
+          "name": "disclaimer",
+          "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+          "value": "Not legal advice and not a conformity assessment. Quoted text is reproduced from EUR-Lex; see DISCLAIMER.md."
+        }
+      ],
+      "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act) — essential requirements",
+      "version": "0.0.0"
+    },
+    "uuid": "343ca9ff-2f3b-5ec5-8301-c97a3be4ab0a"
+  }
+}
