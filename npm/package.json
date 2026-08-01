@@ -4,6 +4,7 @@
   "description": "Annex I and II of the Cyber Resilience Act (Regulation (EU) 2024/2847) as a machine-readable control catalogue with stable, citable identifiers. Not legal advice; not a conformity assessment.",
   "keywords": ["cra", "cyber-resilience-act", "compliance", "oscal", "sbom", "cwe"],
   "license": "Apache-2.0 AND CC-BY-4.0",
+  "author": "Bartłomiej Nawara <barteknawara@gmail.com>",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",

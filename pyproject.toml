@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "Apache-2.0 AND CC-BY-4.0"
 license-files = ["LICENSE"]
-authors = [{ name = "cra-controls contributors" }]
+authors = [{ name = "Bartłomiej Nawara", email = "barteknawara@gmail.com" }]
 keywords = ["cra", "cyber-resilience-act", "compliance", "oscal", "sbom", "cwe"]
 classifiers = [
   "Development Status :: 3 - Alpha",
