@@ -130,7 +130,7 @@
       "type": "string"
     }
   },
-  "$id": "https://github.com/OWNER/cra-controls/schema/requirement.schema.json",
+  "$id": "https://github.com/th00masml/eu-anexes/schema/requirement.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
   "properties": {

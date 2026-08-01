@@ -86,7 +86,6 @@ matches the committed file byte-for-byte.
 
 - EUR-Lex reuse terms for the quoted text.
 - A human read-through of the 38 citations against the Official Journal PDF.
-- Replace the `OWNER` placeholder in URLs with the real repository owner.
 - Annexes III–VIII are not examined.
 - Full licence texts are linked rather than shipped; see `LICENSE`.
 - **EUR-Lex reuse terms for the quoted text are unverified.** This blocks public release.

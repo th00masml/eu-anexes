@@ -19,7 +19,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -31,7 +31,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -43,7 +43,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -57,42 +57,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "1"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -107,7 +107,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -119,7 +119,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -131,7 +131,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -145,42 +145,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -207,7 +207,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -219,7 +219,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -231,7 +231,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -245,47 +245,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "a"
               }
             ],
@@ -317,7 +317,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -329,7 +329,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -341,7 +341,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -355,47 +355,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "b"
               }
             ],
@@ -422,7 +422,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -434,7 +434,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -446,7 +446,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -460,47 +460,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "c"
               }
             ],
@@ -532,7 +532,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -544,7 +544,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -556,7 +556,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -570,47 +570,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "d"
               }
             ],
@@ -642,7 +642,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -654,7 +654,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -666,7 +666,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -680,47 +680,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "e"
               }
             ],
@@ -747,7 +747,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -759,7 +759,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -771,7 +771,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -785,47 +785,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "f"
               }
             ],
@@ -840,7 +840,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -852,7 +852,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -864,7 +864,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -878,47 +878,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "g"
               }
             ],
@@ -945,7 +945,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -957,7 +957,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -969,7 +969,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -983,47 +983,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "h"
               }
             ],
@@ -1050,7 +1050,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1062,7 +1062,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1074,7 +1074,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1088,47 +1088,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "i"
               }
             ],
@@ -1143,7 +1143,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1155,7 +1155,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1167,7 +1167,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1181,47 +1181,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "j"
               }
             ],
@@ -1243,7 +1243,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1255,7 +1255,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1267,7 +1267,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1281,47 +1281,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "k"
               }
             ],
@@ -1348,7 +1348,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1360,7 +1360,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1372,7 +1372,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1386,47 +1386,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "l"
               }
             ],
@@ -1458,7 +1458,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1470,7 +1470,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1482,7 +1482,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1496,47 +1496,47 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "m"
               }
             ],
@@ -1569,7 +1569,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1581,7 +1581,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1593,7 +1593,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1607,42 +1607,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "1"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -1657,7 +1657,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1669,7 +1669,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1681,7 +1681,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1695,42 +1695,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -1745,7 +1745,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1757,7 +1757,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1769,7 +1769,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1783,42 +1783,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "3"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -1833,7 +1833,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1845,7 +1845,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1857,7 +1857,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1871,42 +1871,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "4"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -1921,7 +1921,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -1933,7 +1933,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -1945,7 +1945,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -1959,42 +1959,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "5"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2009,7 +2009,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2021,7 +2021,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2033,7 +2033,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2047,42 +2047,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "6"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2097,7 +2097,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2109,7 +2109,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2121,7 +2121,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2135,42 +2135,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "7"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "automatable"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2185,7 +2185,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2197,7 +2197,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2209,7 +2209,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2223,42 +2223,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "I"
               },
               {
                 "name": "part",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "manual"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2279,7 +2279,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2291,7 +2291,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2303,7 +2303,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2317,37 +2317,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "1"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2362,7 +2362,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2374,7 +2374,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2386,7 +2386,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2400,37 +2400,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2445,7 +2445,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2457,7 +2457,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2469,7 +2469,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2483,37 +2483,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "3"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2528,7 +2528,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2540,7 +2540,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2552,7 +2552,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2566,37 +2566,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "4"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2611,7 +2611,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2623,7 +2623,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2635,7 +2635,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2649,37 +2649,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "5"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2694,7 +2694,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2706,7 +2706,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2718,7 +2718,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2732,37 +2732,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "6"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2777,7 +2777,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2789,7 +2789,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2801,7 +2801,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2815,37 +2815,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "7"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2860,7 +2860,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2872,7 +2872,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2884,7 +2884,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2898,37 +2898,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -2943,7 +2943,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -2955,7 +2955,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -2967,7 +2967,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -2981,42 +2981,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "a"
               }
             ],
@@ -3031,7 +3031,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -3043,7 +3043,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -3055,7 +3055,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -3069,42 +3069,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "b"
               }
             ],
@@ -3119,7 +3119,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -3131,7 +3131,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -3143,7 +3143,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -3157,42 +3157,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "c"
               }
             ],
@@ -3207,7 +3207,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -3219,7 +3219,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -3231,7 +3231,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -3245,42 +3245,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "d"
               }
             ],
@@ -3295,7 +3295,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -3307,7 +3307,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -3319,7 +3319,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -3333,42 +3333,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "e"
               }
             ],
@@ -3383,7 +3383,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -3395,7 +3395,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -3407,7 +3407,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -3421,42 +3421,42 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "8"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               },
               {
                 "name": "subpoint",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "f"
               }
             ],
@@ -3471,7 +3471,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "en"
                   }
                 ],
@@ -3483,7 +3483,7 @@
                 "props": [
                   {
                     "name": "language",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "pl"
                   }
                 ],
@@ -3495,7 +3495,7 @@
                 "props": [
                   {
                     "name": "editorial",
-                    "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                    "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                     "value": "true"
                   }
                 ],
@@ -3509,37 +3509,37 @@
               },
               {
                 "name": "annex",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "II"
               },
               {
                 "name": "point",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "9"
               },
               {
                 "name": "verifiability",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "documentary"
               },
               {
                 "name": "status",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "verified"
               },
               {
                 "name": "source-url",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402847"
               },
               {
                 "name": "retrieved",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "2026-07-24"
               },
               {
                 "name": "title-derivation",
-                "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+                "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
                 "value": "truncated-from-statement"
               }
             ],
@@ -3556,18 +3556,18 @@
       "props": [
         {
           "name": "content-digest",
-          "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+          "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
           "value": "sha256:a5e8a778b8d17cdd0c77f094f9b9bf3c13e26a20cfcef916fa3af277f8a41562"
         },
         {
           "name": "disclaimer",
-          "ns": "https://github.com/OWNER/cra-controls/ns/oscal",
+          "ns": "https://github.com/th00masml/eu-anexes/ns/oscal",
           "value": "Not legal advice and not a conformity assessment. Quoted text is reproduced from EUR-Lex; see DISCLAIMER.md."
         }
       ],
       "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act) — essential requirements",
       "version": "0.0.0"
     },
-    "uuid": "343ca9ff-2f3b-5ec5-8301-c97a3be4ab0a"
+    "uuid": "a1b0bfc8-60ba-5bb9-9109-a4ff1cffe136"
   }
 }

@@ -26,10 +26,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/OWNER/cra-controls"
-Source = "https://github.com/OWNER/cra-controls"
-Changelog = "https://github.com/OWNER/cra-controls/blob/main/CHANGELOG.md"
-Issues = "https://github.com/OWNER/cra-controls/issues"
+Homepage = "https://github.com/th00masml/eu-anexes"
+Source = "https://github.com/th00masml/eu-anexes"
+Changelog = "https://github.com/th00masml/eu-anexes/blob/main/CHANGELOG.md"
+Issues = "https://github.com/th00masml/eu-anexes/issues"
 
 [project.optional-dependencies]
 dev = [

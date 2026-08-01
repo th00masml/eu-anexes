@@ -41,10 +41,10 @@ OSCAL_VERSION = "1.1.2"
 DIST_PATH = Path(__file__).resolve().parents[2] / "dist" / "oscal-catalog.json"
 
 #: Namespace for our own props, so they cannot collide with OSCAL-defined names.
-NS = "https://github.com/OWNER/cra-controls/ns/oscal"
+NS = "https://github.com/th00masml/eu-anexes/ns/oscal"
 
 #: Fixed namespace for deterministic UUID derivation.
-_UUID_NS = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/OWNER/cra-controls")
+_UUID_NS = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/th00masml/eu-anexes")
 
 TITLE = "Regulation (EU) 2024/2847 (Cyber Resilience Act) — essential requirements"
 

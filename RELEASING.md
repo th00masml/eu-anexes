@@ -22,11 +22,15 @@ The [`release`](.github/workflows/release.yml) workflow then:
 
 ## One-time setup
 
-- **Replace `OWNER`** with the real GitHub org/user in `pyproject.toml` (`[project.urls]`),
+- ~~**Replace `OWNER`**~~ — **done.** The repository URLs point at
+  `github.com/th00masml/eu-anexes` in `pyproject.toml` (`[project.urls]`),
   `npm/package.json` (`repository`), `src/cra_controls/schema_gen.py` (`_SCHEMA_ID`) and
-  `src/cra_controls/export_oscal.py` (`NS` and `_UUID_NS`). Changing the latter changes the
-  OSCAL catalog `uuid`, so run `cra-controls export --format=all --write` afterwards and commit
-  the regenerated files. (`mappings/cwe-reference.json` needs no change; it points at MITRE.)
+  `src/cra_controls/export_oscal.py` (`NS` and `_UUID_NS`). Because the last of these feeds
+  the UUIDv5 namespace, the OSCAL catalog `uuid` changed with it and the exports were
+  regenerated. If the repository is ever moved or renamed, repeat the substitution and run
+  `cra-controls export --format=all --write` again — the `uuid` will change once more, which
+  is a MAJOR change for consumers who pin it. (`mappings/cwe-reference.json` needs no change;
+  it points at MITRE.)
 - **PyPI trusted publishing:** on PyPI, add a trusted publisher for this repository and the
   `release.yml` workflow. No token is stored; the `pypi` environment gates the job.
 - **npm:** add an `NPM_TOKEN` repository secret with publish rights to the `@cra` scope. Without

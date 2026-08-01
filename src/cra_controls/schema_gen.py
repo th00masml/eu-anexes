@@ -18,7 +18,7 @@ from cra_controls.models import Requirement
 
 SCHEMA_PATH = Path(__file__).resolve().parents[2] / "schema" / "requirement.schema.json"
 
-_SCHEMA_ID = "https://github.com/OWNER/cra-controls/schema/requirement.schema.json"
+_SCHEMA_ID = "https://github.com/th00masml/eu-anexes/schema/requirement.schema.json"
 
 
 def generate() -> str:
