@@ -174,11 +174,12 @@ Annex I" in Annex II point 8(e).
 ## Repository layout
 
 ```
-catalogue/annex-i.yaml      requirement records (empty by design, for now)
-catalogue/annex-ii.yaml
-catalogue/SOURCES.md        what has been verified, against what, with what confidence
+catalogue/annex-i.yaml      requirement records -- 23 for Annex I
+catalogue/annex-ii.yaml     requirement records -- 15 for Annex II
+catalogue/SOURCES.md        what has been verified, against what, and how far the check goes
 schema/                     generated JSON Schema -- never hand-edited
 mappings/                   CWE and other mappings, kept separate so they can be replaced
+dist/                       generated exports, committed and gated in CI
 src/cra_controls/models.py  the source of truth for the record shape
 tests/                      the contract: identifier grammar and the citation gate
 ```
@@ -214,23 +215,19 @@ tell a user their catalogue is broken when the tool is.
 - A CWE mapping whose `cwe_name` disagrees with the pinned MITRE reference.
 - An in-scope requirement that is neither mapped to a CWE nor marked unmapped.
 
-## Work order
+## What remains
 
-1. ~~Freeze the record schema and the identifier grammar~~ ✅
-2. ~~Citation gate, proven against deliberately broken fixtures~~ ✅
-3. ~~Populate Annex I Part II — 8 records~~ ✅
-4. ~~Annex I Part I and Annex II — 30 further records~~ ✅
-5. ~~`list` command, with the catalogue shipped inside the wheel~~ ✅
-6. ~~OSCAL exporter with a byte-identity determinism test~~ ✅
-7. ~~CWE mappings, name-checked against MITRE, with exhaustive coverage~~ ✅
-8. ~~Packaging: PyPI, npm (`@cra/controls`), tag-driven GitHub Release~~ ✅
+The v0.1 module is feature-complete: the record schema and identifier grammar are frozen, the
+citation gate is proven against deliberately broken fixtures, both annexes are populated, and
+the CLI, OSCAL exporter, CWE mappings and packaging are all in place and gated in CI.
 
-The v0.1 module is feature-complete. What remains before a public release is a human sign-off,
-not code — see [RELEASING.md](RELEASING.md) and [catalogue/SOURCES.md](catalogue/SOURCES.md).
+What is left is human sign-off rather than code. Two items are open, and both gate a release:
+the EUR-Lex reuse terms for the quoted text, and a read-through of the 38 citations against the
+Official Journal PDF by eye. Neither is enforceable by CI, which is why they are recorded in
+[catalogue/SOURCES.md](catalogue/SOURCES.md) and [RELEASING.md](RELEASING.md) rather than in a
+test.
 
-Before any public release: resolve the EUR-Lex reuse terms, and read the 38 citations against
-the PDF by eye. Both are open in [catalogue/SOURCES.md](catalogue/SOURCES.md).
-
+Annexes III to VIII are not examined.
 
 ## Licence
 
