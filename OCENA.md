@@ -1,128 +1,126 @@
-# Ocena repozytorium `cra-controls` — wymiar naukowy i komercyjny
+# Assessment of the `cra-controls` repository — scientific and commercial dimensions
 
-> Dokument ten stanowi ocenę repozytorium pod kątem przydatności naukowej oraz
-> potencjału komercyjnego. Nie jest oceną zgodności z przepisami i nie zastępuje
-> konsultacji prawnej.
-
----
-
-## 1. Charakterystyka repozytorium
-
-`cra-controls` to maszydalne (machine-readable) zestawienie Załączników I i II
-Rozporządzenia (UE) 2024/2847 (Cyber Resilience Act) ze stabilnymi, cytowalnymi
-identyfikatorami. Każdy z 38 rekordów zawiera:
-
-- unikalny identyfikator (np. `CRA-A1-P1-02e`),
-- cytat z Dziennika Urzędowego w języku angielskim i polskim,
-- metadane: typ wymagania, weryfikowalność, status, źródło.
-
-Kod jest napisany w Pythonie; katalog danych jest udostępniony jednocześnie jako
-pakiet PyPI (`cra-controls`) i npm (`@cra/controls`). Eksport do formatu OSCAL
-(NIST) pozwala na integrację z narzędziami GRC.
+> This document assesses the repository for scientific usefulness and commercial
+> potential. It is not a compliance assessment and does not replace legal advice.
 
 ---
 
-## 2. Ocena naukowa
+## 1. Repository overview
 
-### 2.1 Wartość dla badań
+`cra-controls` is a machine-readable catalogue of Annexes I and II of Regulation
+(EU) 2024/2847 (Cyber Resilience Act) with stable, citable identifiers. Each of
+the 38 records contains:
 
-| Kryterium | Ocena | Uzasadnienie |
-|-----------|-------|--------------|
-| Identyfikowalność cytowań | ✅ wysoka | Każdy rekord ma niezmienny identyfikator i cytat weryfikowany wobec PDF Dziennika Urzędowego. Umożliwia to precyzyjne odsyłanie w publikacjach naukowych. |
-| Reprodukowalność | ✅ wysoka | Eksporty są deterministyczne (UUIDv5 zamiast losowego, czas z danych a nie zegara). Testy wymuszają zgodność bajtową. |
-| Transparentność metody | ✅ wysoka | `catalogue/SOURCES.md` dokumentuje metodę ekstrakcji, ryzyka resztkowe i to, co pozostaje niezweryfikowane. |
-| Zakres | ⚠️ ograniczony | Obejmuje wyłącznie Załączniki I i II. Załączniki III–VIII nie są uwzględnione. |
-| Mapowania CWE | ✅ wartościowe | 28 mapowań dla 13 wymagań, z uzasadnieniem braku mapowania dla wymagań procesowych. Pinowanie referencji MITRE gwarantuje spójność nazw. |
-| Otwartość danych | ✅ CC-BY-4.0 | Dane katalogowe udostępnione na licencji pozwalającej na cytowanie i redystrybucję. |
+- a unique identifier (e.g. `CRA-A1-P1-02e`),
+- a quotation from the Official Journal in English and Polish,
+- metadata: requirement type, verifiability, status, source.
 
-### 2.2 Przydatność do badań
-
-Repozytorium jest użyteczne dla badań z obszarów:
-
-- **Cyberbezpieczeństwa regulacyjnego** — pozwala na systematyczne odnoszenie się do
-  konkretnych punktów Aktu i ich porównywanie z innymi regulacjami (ISO 27001, NIST
-  CSF, CIS Controls).
-- **Inżynierii wymagań** — katalog ze stabilnymi ID może służyć jako dane wejściowe
-  do analiz pokrycia wymagań (requirements traceability), studiów przeglądowych i
-  systematycznych map literatury.
-- **Informatyki prawniczej (legal informatics)** — struktura identyfikatorów i
-  eksport OSCAL stanowią przykład formalnej reprezentacji tekstu normatywnego, użyteczny
-  jako studium przypadku.
-- **Analiz zgodności** — zmienna `verifiability` (automatable / manual / documentary)
-  jest wstępną klasyfikacją weryfikowalności maszynowej, którą można rozwijać i
-  kwestionować empirycznie.
-
-### 2.3 Ograniczenia naukowe
-
-- Mapa CWE pochodzi od jednego autora; nie przeszła recenzji niezależnej.
-- Podział na `verifiability` jest interpretacją, nie ustalonym faktem prawnym.
-- Nie są objęte Załączniki III–VIII, które zawierają m.in. wymagania dla produktów
-  o podwyższonym ryzyku (Annex III) i wymagania dla oceny zgodności (Annex IV–VIII).
-- Ingest scripts (skrypty ekstrakcji z HTML/PDF) nie są dostępne w repozytorium —
-  utrudnia to pełną reprodukowalność procesu tworzenia katalogu.
+The code is written in Python; the data catalogue is published simultaneously as
+a PyPI package (`cra-controls`) and an npm package (`@cra/controls`). Export to
+the OSCAL format (NIST) enables integration with GRC tooling.
 
 ---
 
-## 3. Ocena komercyjna
+## 2. Scientific assessment
 
-### 3.1 Wartość rynkowa
+### 2.1 Research value
 
-| Kryterium | Ocena | Uzasadnienie |
-|-----------|-------|--------------|
-| Czas wejścia na rynek | ✅ optymalny | CRA obowiązuje od 10 grudnia 2024; ogólne stosowanie od 11 grudnia 2027. Okno 3 lat to czas masowego wdrażania narzędzi zgodności. |
-| Integracja z ekosystemem | ✅ dobra | Pakiet Python (PyPI) i npm, eksport OSCAL — niski próg integracji dla dostawców narzędzi GRC, IDE, SBOM i skanerów. |
-| Stabilność identyfikatorów | ✅ kluczowa zaleta | Identyfikatory nigdy nie są zmieniane ani przydzielane ponownie. Produkty klienckie mogą je wbudować bez ryzyka regresji. |
-| Licencja kodu | ✅ Apache-2.0 | Zawiera klauzulę patentową — wymaganie dla adopcji korporacyjnej. |
-| Licencja danych | ⚠️ CC-BY-4.0 (warunki EUR-Lex niepotwierdzone) | Wymóg atrybucji jest możliwy do spełnienia; jednak warunki ponownego użycia tekstu z EUR-Lex nie zostały jeszcze zweryfikowane — to jedyna blokada przed pierwszym publicznym wydaniem. |
-| Kompletność produktu | ✅ wysoka | CLI, eksporty, schema JSON, testy, CI, release pipeline — gotowe do produkcji. |
+| Criterion | Rating | Rationale |
+|-----------|--------|-----------|
+| Citation traceability | ✅ high | Every record has an immutable identifier and a quotation verified against the Official Journal PDF. This enables precise referencing in academic publications. |
+| Reproducibility | ✅ high | Exports are deterministic (UUIDv5 instead of random, timestamps from data rather than the system clock). Tests enforce byte-level consistency. |
+| Methodological transparency | ✅ high | `catalogue/SOURCES.md` documents the extraction method, residual risks, and what remains unverified. |
+| Scope | ⚠️ limited | Covers only Annexes I and II. Annexes III–VIII are not included. |
+| CWE mappings | ✅ valuable | 28 mappings for 13 requirements, with justification for the absence of mappings for process requirements. Pinning MITRE references ensures name consistency. |
+| Data openness | ✅ CC-BY-4.0 | Catalogue data is licensed to allow citation and redistribution. |
 
-### 3.2 Możliwe modele komercyjne
+### 2.2 Research applicability
 
-1. **Komponent open-source w narzędziach GRC/compliance** — producenci platform
-   takich jak ServiceNow, Archer, Drata, Vanta mogą osadzić katalog jako warstwę
-   danych referencyjnych bez budowania własnej ekstrakcji z Dziennika Urzędowego.
+The repository is useful for research in the following areas:
 
-2. **Integracja z narzędziami SBOM/SCA** — identyfikatory `CRA-A1-P1-02a` (szyfrowanie)
-   czy `CRA-A1-P1-02e` (ochrona danych w tranzycie) z mapowaniem CWE mogą być
-   bezpośrednio konsumowane przez skanery bezpieczeństwa (Grype, Trivy, OWASP
-   Dependency-Check) do wyjaśniania, dlaczego dana podatność jest istotna dla zgodności.
+- **Regulatory cybersecurity** — enables systematic reference to specific provisions
+  of the Act and their comparison with other frameworks (ISO 27001, NIST CSF,
+  CIS Controls).
+- **Requirements engineering** — a catalogue with stable IDs can serve as input
+  for requirements traceability analyses, literature reviews, and systematic maps.
+- **Legal informatics** — the identifier structure and OSCAL export are an example
+  of formal representation of normative text, useful as a case study.
+- **Compliance analysis** — the `verifiability` field (automatable / manual /
+  documentary) is a preliminary classification of machine verifiability that can
+  be developed and tested empirically.
 
-3. **Warstwa policy-as-code** — eksport OSCAL pozwala na użycie w narzędziach
-   oceniających polityki (np. OpenSCAP, Compliance Operator w Kubernetes).
+### 2.3 Scientific limitations
 
-4. **Usługi doradcze i szkoleniowe** — cytowalne ID umożliwiają tworzenie matryc
-   pokrycia (coverage matrices) i audytów luk, które można sprzedawać jako usługę
-   profesjonalną.
-
-### 3.3 Ryzyka komercyjne
-
-| Ryzyko | Poziom | Uwaga |
-|--------|--------|-------|
-| Warunki EUR-Lex dla cytowanego tekstu | 🔴 blokujące | Muszą zostać wyjaśnione przed publicznym wydaniem. |
-| Zasięg tylko Załączników I–II | 🟡 umiarkowane | Klienci mogą potrzebować Załączników III–VIII; dostawcy będą musieli rozbudować katalog samodzielnie lub poczekać. |
-| Brak ręcznej weryfikacji 38 cytowań | 🟡 umiarkowane | SOURCES.md dokumentuje to jako jedną otwartą pozycję. Niezrobienie tego przed wydaniem naraża reputację. |
-| Konkurencja ze strony organów standaryzacyjnych | 🟢 niskie | CEN/CENELEC JTC 13 pracuje nad normami zharmonizowanymi; mapowania na normy będą możliwe dopiero po ich stabilizacji. Repozytorium jest przed tą falą. |
-| Przestarzałość po zmianie aktu | 🟢 niskie | Protokół identyfikatorów (brak reuse, `superseded_by`) obsługuje nowelizacje. |
+- The CWE mapping was produced by a single author and has not undergone independent
+  peer review.
+- The `verifiability` classification is an interpretation, not an established legal
+  fact.
+- Annexes III–VIII are not covered; these include requirements for high-risk products
+  (Annex III) and conformity assessment requirements (Annexes IV–VIII).
+- Ingest scripts (extraction scripts from HTML/PDF) are not available in the
+  repository, which limits full reproducibility of the catalogue creation process.
 
 ---
 
-## 4. Podsumowanie
+## 3. Commercial assessment
 
-### Naukowe
+### 3.1 Market value
 
-Repozytorium wyróżnia się **wysoką starannością metodologiczną**: weryfikacja bajtowa
-cytowań względem PDF Dziennika Urzędowego, deterministyczne eksporty i szczera
-dokumentacja tego, co nie zostało jeszcze zweryfikowane. Dla badacza to rzadka cecha
-w projektach tego rodzaju. Główne ograniczenie to niepełny zakres (Załączniki III–VIII)
-i brak ingest scripts w repozytorium.
+| Criterion | Rating | Rationale |
+|-----------|--------|-----------|
+| Time to market | ✅ optimal | The CRA has been in force since 10 December 2024; general application from 11 December 2027. The 3-year window is the period of mass compliance tooling deployment. |
+| Ecosystem integration | ✅ good | Python (PyPI) and npm packages, OSCAL export — low integration barrier for GRC tool vendors, IDEs, SBOM tools, and scanners. |
+| Identifier stability | ✅ key advantage | Identifiers are never changed or reassigned. Client products can embed them without risk of regression. |
+| Code licence | ✅ Apache-2.0 | Includes a patent clause — a requirement for corporate adoption. |
+| Data licence | ⚠️ CC-BY-4.0 (EUR-Lex terms unconfirmed) | The attribution requirement is fulfillable; however, the terms of reuse for text from EUR-Lex have not yet been verified — this is the only blocker before the first public release. |
+| Product completeness | ✅ high | CLI, exports, JSON schema, tests, CI, release pipeline — production-ready. |
 
-**Ocena naukowa: dobra, z potencjałem rozbudowy.**
+### 3.2 Possible commercial models
 
-### Komercyjne
+1. **Open-source component in GRC/compliance tools** — platform vendors such as
+   ServiceNow, Archer, Drata, and Vanta can embed the catalogue as a reference
+   data layer without building their own extraction from the Official Journal.
 
-Repozytorium jest technicznie gotowe do integracji: ma stabilne API, dwa formaty
-pakietu, eksport OSCAL i rygorystyczny CI. Jedyną blokadą prawną pozostają warunki
-EUR-Lex — po ich wyjaśnieniu projekt może być wydany i stanowić fundament narzędzi
-zgodności z CRA dla szerokiego ekosystemu.
+2. **Integration with SBOM/SCA tools** — identifiers such as `CRA-A1-P1-02a`
+   (encryption) or `CRA-A1-P1-02e` (data in transit protection) with CWE mappings
+   can be consumed directly by security scanners (Grype, Trivy, OWASP
+   Dependency-Check) to explain why a given vulnerability is relevant to compliance.
 
-**Ocena komercyjna: wysoka gotowość techniczna; jedna blokada prawna do usunięcia.**
+3. **Policy-as-code layer** — the OSCAL export enables use in policy evaluation
+   tools (e.g. OpenSCAP, Compliance Operator in Kubernetes).
+
+4. **Advisory and training services** — citable IDs make it possible to create
+   coverage matrices and gap audits that can be sold as professional services.
+
+### 3.3 Commercial risks
+
+| Risk | Level | Note |
+|------|-------|-------|
+| EUR-Lex terms for quoted text | 🔴 blocking | Must be clarified before public release. |
+| Coverage limited to Annexes I–II | 🟡 moderate | Customers may need Annexes III–VIII; vendors will need to extend the catalogue themselves or wait. |
+| No manual verification of the 38 quotations | 🟡 moderate | SOURCES.md documents this as an open item. Failing to address it before release risks reputational damage. |
+| Competition from standardisation bodies | 🟢 low | CEN/CENELEC JTC 13 is working on harmonised standards; mappings to those standards will only be possible after they stabilise. The repository is ahead of that wave. |
+| Obsolescence after legislative amendment | 🟢 low | The identifier protocol (no reuse, `superseded_by`) handles amendments. |
+
+---
+
+## 4. Summary
+
+### Scientific
+
+The repository stands out for its **high methodological rigour**: byte-level
+verification of quotations against the Official Journal PDF, deterministic exports,
+and honest documentation of what has not yet been verified. For a researcher, this
+is a rare quality in projects of this kind. The main limitation is the incomplete
+scope (Annexes III–VIII) and the absence of ingest scripts in the repository.
+
+**Scientific rating: good, with potential for extension.**
+
+### Commercial
+
+The repository is technically ready for integration: it has a stable API, two
+package formats, an OSCAL export, and rigorous CI. The only legal blocker remains
+the EUR-Lex terms — once clarified, the project can be released and serve as the
+foundation for CRA compliance tooling across the broader ecosystem.
+
+**Commercial rating: high technical readiness; one legal blocker to resolve.**
